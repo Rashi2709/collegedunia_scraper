@@ -1,0 +1,1724 @@
+{
+  "canonicalUrl": "",
+  "fullUrl": "india-colleges",
+  "adsParams": {
+    "stream": "0",
+    "page": "listing"
+  },
+  "featured_colleges": [],
+  "has_text_ranking": false,
+  "colleges": [
+    {
+      "college_id": "57018",
+      "college_name": "GITAM School of Business",
+      "college_short_form": "GITAM School of Business Bangalore",
+      "state": "Karnataka",
+      "state_id": "17",
+      "city_id": "227",
+      "college_city": "Bangalore",
+      "logo": "public/college_data/images/logos/17447160911743855508gitamLogonew11.png",
+      "cover": "public/college_data/images/appImage/1551940112cover.png",
+      "approvals": [
+        "AACSB"
+      ],
+      "major_stream_rating": "8.3968",
+      "rating": "8.4",
+      "fees": [
+        {
+          "link": "courses-fees?slug=bachelor-of-business-administration-bba&course_type=Full-Time",
+          "fee": 139600,
+          "short_form": "BBA/BMS",
+          "name": "BBA/BMS - Bachelor of Business Administration",
+          "count": 2,
+          "type": "First Year Fees",
+          "course_id": "15"
+        },
+        {
+          "link": "master-of-business-administration-mba-1316",
+          "fee": 418300,
+          "short_form": "MBA/PGDM",
+          "name": "MBA/PGDM - Master of Business Administration",
+          "count": 1,
+          "type": "First Year Fees",
+          "course_id": "120"
+        }
+      ],
+      "reviewsData": [],
+      "rankingData": [],
+      "singlePage": "0",
+      "url": "college/57018-gitam-school-of-business-bangalore",
+      "cutoff_data": [],
+      "tagline": "",
+      "placement": {
+        "average_salary": "660000",
+        "highest_salary": "1050000"
+      },
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "college/57018-gitam-school-of-business-bangalore/cutoff",
+      "stream_ranking": {
+        "count": 0
+      },
+      "is_compare": false,
+      "listing_name": "",
+      "naac_grading": "A++",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "50",
+      "videoCount": "0",
+      "courseCount": 5,
+      "availableTabs": {
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Medical",
+        "Transport",
+        "Sports",
+        "Comp Labs",
+        "Laboratory",
+        "Library",
+        "Auditorium",
+        "Cafeteria",
+        "Hostel",
+        "Security",
+        "Wi-FI Campus",
+        "e-classroom",
+        "Gym"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "56090",
+      "college_name": "RajaRajeswari College of Engineering - [RRCE]",
+      "college_short_form": "RRCE",
+      "state": "Karnataka",
+      "state_id": "17",
+      "city_id": "227",
+      "college_city": "Bangalore",
+      "logo": "public/college_data/images/logos/1466572593footer-rrce-img.png",
+      "cover": "public/college_data/images/appImage/_3.jpg",
+      "approvals": [
+        "AICTE",
+        "UGC",
+        "NBA"
+      ],
+      "major_stream_rating": "8.3944",
+      "rating": "8.4",
+      "fees": [
+        {
+          "link": "courses-fees?slug=bachelor-of-engineering-be&course_type=Full-Time",
+          "fee": 220000,
+          "short_form": "BE/B.Tech",
+          "name": "BE/B.Tech - Bachelor of Technology",
+          "count": 9,
+          "type": "First Year Fees",
+          "course_id": "18"
+        },
+        {
+          "link": "courses-fees?slug=bachelor-of-engineering-be-lateral&course_type=Full-Time",
+          "fee": 220000,
+          "short_form": "BE/B.Tech Lateral",
+          "name": "BE/B.Tech lateral - Bachelor of Technology Lateral",
+          "count": 9,
+          "type": "First Year Fees",
+          "course_id": "218"
+        }
+      ],
+      "reviewsData": {
+        "student": "Student",
+        "studentStatus": null,
+        "avgRating": 3.5,
+        "defaultDesc": "This college fee is less compared to other colleges \nThis college is accesible and easy to reach by public transport.\nThis college is just above average and should do well by the management side.\nThe principal should encourage the student more.",
+        "totalStudent": "89",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 1,
+            "poor": 2,
+            "avg": 18,
+            "very_good": 30,
+            "excellent": 14,
+            "total": 65
+          },
+          "avg_reviews_academic_rating": 3.85,
+          "avg_reviews_faculty_rating": 3.65,
+          "avg_reviews_infrastructure_rating": 3.8,
+          "avg_reviews_accommodation_food_rating": 3.1,
+          "avg_reviews_social_life_rating": 3.3,
+          "avg_reviews_placement_rating": 3,
+          "avg_total": 3.5,
+          "total_student": "89"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2025,
+          "logo": "the_week1569844170.png",
+          "agencyId": 33,
+          "rankingOfCollege": 241,
+          "rankingOutOfTotalNoOfCollege": 286,
+          "agency": "The Week"
+        }
+      ],
+      "singlePage": "0",
+      "url": "college/56090-rajarajeswari-college-of-engineering-rrce-bangalore",
+      "cutoff_data": [],
+      "tagline": "Best in Academics",
+      "placement": {
+        "average_salary": "450000",
+        "highest_salary": "2400000"
+      },
+      "placement_percentage": "84",
+      "top_course": [],
+      "view_all_course": "college/56090-rajarajeswari-college-of-engineering-rrce-bangalore/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "the_week1569844170.png",
+          "outlook1569844006.png",
+          "what_does_the_times_of_india_logo_stand_for_quora_india_emblam_602_2471600316640.jpg"
+        ],
+        "count": 3
+      },
+      "is_compare": false,
+      "listing_name": "RRCE",
+      "naac_grading": "A+",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "36",
+      "videoCount": "0",
+      "courseCount": 31,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Auditorium",
+        "Cafeteria",
+        "Classrooms",
+        "Comp Labs",
+        "Hostel",
+        "Banks",
+        "Laboratory",
+        "Medical",
+        "Transport",
+        "Sports"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "63279",
+      "college_name": "Bharti Vishwavidyalaya",
+      "college_short_form": "Bharti Vishwavidyalaya Durg",
+      "state": "Chhattisgarh",
+      "state_id": "7",
+      "city_id": "110",
+      "college_city": "Durg",
+      "logo": "public/college_data/images/logos/164941010412344554.jpg",
+      "cover": "public/college_data/images/appImage/1647933881DSC0499421.jpg",
+      "approvals": [
+        "UGC"
+      ],
+      "major_stream_rating": "8.3938",
+      "rating": "8.4",
+      "fees": [
+        {
+          "link": "courses-fees?course_id=9548",
+          "fee": 19950,
+          "short_form": "B.Sc",
+          "name": "B.Sc - Bachelor of Science",
+          "count": 7,
+          "type": "First Year Fees",
+          "course_id": "6"
+        },
+        {
+          "link": "courses-fees?course_id=4384",
+          "fee": 25950,
+          "short_form": "M.Sc",
+          "name": "M.Sc - Master of Science",
+          "count": 9,
+          "type": "First Year Fees",
+          "course_id": "111"
+        }
+      ],
+      "reviewsData": [],
+      "rankingData": [],
+      "singlePage": "0",
+      "url": "university/63279-bharti-vishwavidyalaya-durg",
+      "cutoff_data": [],
+      "tagline": "",
+      "placement": {
+        "average_salary": "0",
+        "highest_salary": "500000"
+      },
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "university/63279-bharti-vishwavidyalaya-durg/cutoff",
+      "stream_ranking": {
+        "count": 0
+      },
+      "is_compare": false,
+      "listing_name": "",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "31",
+      "videoCount": "0",
+      "courseCount": 107,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Comp Labs",
+        "Sports",
+        "Gym",
+        "Medical",
+        "Cafeteria",
+        "Library",
+        "Auditorium",
+        "Hostel",
+        "Laboratory"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "18908",
+      "college_name": "NCRD'S Sterling Institute Of Management Studies",
+      "college_short_form": "NCRD'S Sterling Institute Of Management Studies Navi Mumbai",
+      "state": "Maharashtra",
+      "state_id": "21",
+      "city_id": "16337",
+      "college_city": "Navi Mumbai",
+      "logo": "public/college_data/images/logos/1752760873Screenshot20250717193103.png",
+      "cover": "public/college_data/images/appImage/1507022513cover.jpg",
+      "approvals": [
+        "AICTE"
+      ],
+      "major_stream_rating": "8.392",
+      "rating": "8.4",
+      "fees": [
+        {
+          "link": "courses-fees?course_id=7235",
+          "fee": 134000,
+          "short_form": "MMS",
+          "name": "MMS - Master of Management Studies",
+          "count": 1,
+          "type": "First Year Fees",
+          "course_id": "199"
+        },
+        {
+          "link": "courses-fees?course_id=1301",
+          "fee": 66000,
+          "short_form": "BBA/BMS",
+          "name": "BBA/BMS - Bachelor of Business Administration",
+          "count": 1,
+          "type": "First Year Fees",
+          "course_id": "15"
+        }
+      ],
+      "reviewsData": {
+        "student": "Prem sandip koli",
+        "studentStatus": null,
+        "avgRating": 3.4,
+        "defaultDesc": "I choose these college over different colleges because i like the campus so much and also the staff was so beautiful before the admission so i choosed these college and i am very happy for my decision of these",
+        "totalStudent": "10",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 0,
+            "poor": 2,
+            "avg": 2,
+            "very_good": 1,
+            "excellent": 4,
+            "total": 9
+          },
+          "avg_reviews_academic_rating": 3.75,
+          "avg_reviews_faculty_rating": 3.55,
+          "avg_reviews_infrastructure_rating": 3.55,
+          "avg_reviews_accommodation_food_rating": 2.7,
+          "avg_reviews_social_life_rating": 3.6,
+          "avg_reviews_placement_rating": 3.15,
+          "avg_total": 3.4,
+          "total_student": "10"
+        }
+      },
+      "rankingData": [],
+      "singlePage": "0",
+      "url": "college/18908-ncrdssterlinginstituteofmanagementstudies-navi-mumbai",
+      "cutoff_data": [],
+      "tagline": "Best in Academics",
+      "placement": false,
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "college/18908-ncrdssterlinginstituteofmanagementstudies-navi-mumbai/cutoff",
+      "stream_ranking": {
+        "count": 0
+      },
+      "is_compare": false,
+      "listing_name": "",
+      "naac_grading": "A+",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "121",
+      "videoCount": "3",
+      "courseCount": 3,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Sports",
+        "Cafeteria",
+        "Library",
+        "Auditorium",
+        "Comp Labs",
+        "Laboratory",
+        "Hostel",
+        "Medical",
+        "Security",
+        "Classrooms"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "62401",
+      "college_name": "Rajkiya Engineering College, Bijnor",
+      "college_short_form": "REC Bijnor",
+      "state": "Uttar Pradesh",
+      "state_id": "33",
+      "city_id": "523",
+      "college_city": "Bijnor",
+      "logo": "public/college_data/images/logos/1617873188download.jpeg",
+      "cover": "public/college_data/images/appImage/1617862600Recbcov.jpg",
+      "approvals": [
+        "AICTE"
+      ],
+      "major_stream_rating": "8.392",
+      "rating": "8.4",
+      "fees": [
+        {
+          "link": "courses-fees?slug=bachelor-of-technology-btech&course_type=Full-Time",
+          "fee": 59680,
+          "short_form": "BE/B.Tech",
+          "name": "BE/B.Tech - Bachelor of Technology",
+          "count": 3,
+          "type": "First Year Fees",
+          "course_id": "18"
+        },
+        {
+          "link": "courses-fees?slug=bachelor-of-technology-btech-lateral&course_type=Full-Time",
+          "fee": 59680,
+          "short_form": "BE/B.Tech Lateral",
+          "name": "BE/B.Tech lateral - Bachelor of Technology Lateral",
+          "count": 3,
+          "type": "First Year Fees",
+          "course_id": "218"
+        }
+      ],
+      "reviewsData": {
+        "student": "Mayank kumar",
+        "studentStatus": null,
+        "avgRating": 3.3,
+        "defaultDesc": "The college need maintenance and also paint . College look very old in structure. The college name board is also not working properly from  last 2 to 3 years. \nCollege need a new look and designs .     \nI am passout student ",
+        "totalStudent": "42",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 0,
+            "poor": 1,
+            "avg": 7,
+            "very_good": 7,
+            "excellent": 1,
+            "total": 16
+          },
+          "avg_reviews_academic_rating": 3.5,
+          "avg_reviews_faculty_rating": 3.5,
+          "avg_reviews_infrastructure_rating": 3.55,
+          "avg_reviews_accommodation_food_rating": 3.15,
+          "avg_reviews_social_life_rating": 0,
+          "avg_reviews_placement_rating": 2.85,
+          "avg_total": 3.3,
+          "total_student": "42"
+        }
+      },
+      "rankingData": [],
+      "singlePage": "0",
+      "url": "college/62401-rajkiya-engineering-college-bijnor-bijnor",
+      "cutoff_data": [],
+      "tagline": "Best in Faculty",
+      "placement": {
+        "average_salary": "0",
+        "highest_salary": "700000"
+      },
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "college/62401-rajkiya-engineering-college-bijnor-bijnor/cutoff",
+      "stream_ranking": {
+        "count": 0
+      },
+      "is_compare": false,
+      "listing_name": "REC Bijnor",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "23",
+      "videoCount": "1",
+      "courseCount": 6,
+      "availableTabs": {
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Hostel",
+        "Sports",
+        "Wi-FI Campus",
+        "Library",
+        "Comp Labs",
+        "Communication Centre"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "6911",
+      "college_name": "National Institute of Fashion Technology - [NIFT] Patna",
+      "college_short_form": "NIFT Patna",
+      "state": "Bihar",
+      "state_id": "5",
+      "city_id": "95",
+      "college_city": "Patna",
+      "logo": "public/college_data/images/logos/1736273428NIFT.png",
+      "cover": "public/college_data/images/appImage/1736273428NIFTpatna.png",
+      "approvals": [],
+      "major_stream_rating": "8.39",
+      "rating": "8.4",
+      "fees": [
+        {
+          "link": "courses-fees?slug=bachelor-of-design-bdes&course_type=Full-Time",
+          "fee": 347900,
+          "short_form": "B.Des",
+          "name": "B.Des - Bachelor of Design",
+          "count": 5,
+          "type": "First Year Fees",
+          "course_id": "3"
+        },
+        {
+          "link": "courses-fees?course_id=5852",
+          "fee": 341700,
+          "short_form": "M.Des",
+          "name": "M.Des - Master of Design",
+          "count": 1,
+          "type": "First Year Fees",
+          "course_id": "89"
+        }
+      ],
+      "reviewsData": {
+        "student": "Meghna Manaswini",
+        "studentStatus": null,
+        "avgRating": 4.2,
+        "defaultDesc": "Other collages like NID which is considered very prestigious and India's number one design college, is very unique and different from nift which is only a fasion based coursive college, it has frequent fashion shows and events which only focus on Fasion related stuff, the course which the course which I took which is fashion communication promises to  teach us animation and various other subjects like photography and videography film making and various other digital stuff but as I came across the course and teachings I got to know that it is only based on fashion related stuff and when the student goes into industry exposure it is very difficult for the student to work in an environment which is not based on fashion related stuff so NIFT is very different from NID. I could not choose nid because it has comparatively difficult level exams and even and inter view level hence I had to choose this college nift patna. ",
+        "totalStudent": "24",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 1,
+            "poor": 7,
+            "avg": 0,
+            "very_good": 4,
+            "excellent": 2,
+            "total": 14
+          },
+          "avg_reviews_academic_rating": 4.45,
+          "avg_reviews_faculty_rating": 4.35,
+          "avg_reviews_infrastructure_rating": 4.2,
+          "avg_reviews_accommodation_food_rating": 3.9,
+          "avg_reviews_social_life_rating": 4.35,
+          "avg_reviews_placement_rating": 4.15,
+          "avg_total": 4.2,
+          "total_student": "24"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2024,
+          "logo": "screenshot_2023_02_04_1710061675510850.png",
+          "agencyId": 41,
+          "rankingOfCollege": 28,
+          "rankingOutOfTotalNoOfCollege": 30,
+          "agency": "IIRF"
+        }
+      ],
+      "singlePage": "0",
+      "url": "college/6911-national-institute-of-fashion-technology-nift-patna-patna",
+      "cutoff_data": [],
+      "tagline": "Best in Academics",
+      "placement": false,
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "college/6911-national-institute-of-fashion-technology-nift-patna-patna/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "collegedunia_2025_ranking1733467060.png",
+          "india_today_1569843914.png",
+          "the_week1569844170.png"
+        ],
+        "count": 5
+      },
+      "is_compare": true,
+      "listing_name": "",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "10",
+      "videoCount": "1",
+      "courseCount": 6,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Comp Labs",
+        "Sports",
+        "Medical",
+        "Library",
+        "Auditorium",
+        "Hostel",
+        "Cafeteria"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "6915",
+      "college_name": "National Institute of Fashion Technology - [NIFT] Gandhi Nagar",
+      "college_short_form": "NIFT Gandhinagar",
+      "state": "Gujarat",
+      "state_id": "12",
+      "city_id": "138",
+      "college_city": "Gandhinagar",
+      "logo": "public/college_data/images/logos/1736415377NIFT.png",
+      "cover": "public/college_data/images/appImage/6915_NIFT_New.jpg",
+      "approvals": [],
+      "major_stream_rating": "8.39",
+      "rating": "8.4",
+      "fees": [
+        {
+          "link": "courses-fees?slug=bachelor-of-design-bdes&course_type=Full-Time",
+          "fee": 341700,
+          "short_form": "B.Des",
+          "name": "B.Des - Bachelor of Design",
+          "count": 7,
+          "type": "First Year Fees",
+          "course_id": "3"
+        },
+        {
+          "link": "courses-fees?course_id=5838",
+          "fee": 341700,
+          "short_form": "M.Des",
+          "name": "M.Des - Master of Design",
+          "count": 3,
+          "type": "First Year Fees",
+          "course_id": "89"
+        }
+      ],
+      "reviewsData": {
+        "student": "Anuja",
+        "studentStatus": null,
+        "avgRating": 4.2,
+        "defaultDesc": "I considered this college as i dont want to do anything regular or common. I wanted to do something new and unique. And fashion always excited me. And in nift , bftech course was very apt for me as I'm not into designing as such but fashion and apparel is what i love",
+        "totalStudent": "31",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 0,
+            "poor": 0,
+            "avg": 2,
+            "very_good": 13,
+            "excellent": 14,
+            "total": 29
+          },
+          "avg_reviews_academic_rating": 4.3,
+          "avg_reviews_faculty_rating": 4.3,
+          "avg_reviews_infrastructure_rating": 4.15,
+          "avg_reviews_accommodation_food_rating": 4.35,
+          "avg_reviews_social_life_rating": 4.35,
+          "avg_reviews_placement_rating": 3.7,
+          "avg_total": 4.2,
+          "total_student": "31"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2024,
+          "logo": "screenshot_2023_02_04_1710061675510850.png",
+          "agencyId": 41,
+          "rankingOfCollege": 14,
+          "rankingOutOfTotalNoOfCollege": 30,
+          "agency": "IIRF"
+        }
+      ],
+      "singlePage": "0",
+      "url": "college/6915-national-institute-of-fashion-technology-nift-gandhi-nagar-gandhinagar",
+      "cutoff_data": [],
+      "tagline": "Best in Accomodation",
+      "placement": false,
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "college/6915-national-institute-of-fashion-technology-nift-gandhi-nagar-gandhinagar/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "collegedunia_2025_ranking1733467060.png",
+          "india_today_1569843914.png",
+          "the_week1569844170.png"
+        ],
+        "count": 5
+      },
+      "is_compare": true,
+      "listing_name": "",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "80",
+      "videoCount": "1",
+      "courseCount": 10,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        }
+      },
+      "facilities": [
+        "Comp Labs",
+        "Sports",
+        "Medical",
+        "Library",
+        "Auditorium",
+        "Hostel",
+        "Cafeteria",
+        "Laboratory",
+        "Gym"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "6916",
+      "college_name": "National Institute of Fashion Technology - [NIFT] Kolkata",
+      "college_short_form": "NIFT Kolkata",
+      "state": "West Bengal",
+      "state_id": "35",
+      "city_id": "608",
+      "college_city": "Kolkata",
+      "logo": "public/college_data/images/logos/1736744869NIFT.png",
+      "cover": "public/college_data/images/appImage/1736754392Kolkata.jpeg",
+      "approvals": [
+        "AICTE"
+      ],
+      "major_stream_rating": "8.39",
+      "rating": "8.4",
+      "fees": [
+        {
+          "link": "courses-fees?slug=bachelor-of-design-bdes&course_type=Full-Time",
+          "fee": 341700,
+          "short_form": "B.Des",
+          "name": "B.Des - Bachelor of Design",
+          "count": 7,
+          "type": "First Year Fees",
+          "course_id": "3"
+        },
+        {
+          "link": "courses-fees?course_id=5852",
+          "fee": 341700,
+          "short_form": "M.Des",
+          "name": "M.Des - Master of Design",
+          "count": 1,
+          "type": "First Year Fees",
+          "course_id": "89"
+        }
+      ],
+      "reviewsData": {
+        "student": "Tripti Dwivedi",
+        "studentStatus": null,
+        "avgRating": 3.9,
+        "defaultDesc": "I chose national Institute of fashion technology over other because this is an elite institution run by government of India talking about comparison my course provides a real and an authentic degree on graduation and placemenrs too. \nFor being admitted to this college one need to appear for an entrance exam named NIFT for b design one need to appear for general ability test and creative ability test held on same day if they could pass sone certain cut off then they will have to appear for situation test held approximately one month after the CAT and GAT then the final results are out taking marks in consideration of the three exam one is provided by common merit rank vnd then category rank but for Bftech one need to appear only for general ability test held on same day as b design and the results for thua are announced with the final result of b design ",
+        "totalStudent": "21",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 1,
+            "poor": 5,
+            "avg": 0,
+            "very_good": 5,
+            "excellent": 9,
+            "total": 20
+          },
+          "avg_reviews_academic_rating": 4.2,
+          "avg_reviews_faculty_rating": 4.2,
+          "avg_reviews_infrastructure_rating": 4.15,
+          "avg_reviews_accommodation_food_rating": 2.8,
+          "avg_reviews_social_life_rating": 3.8,
+          "avg_reviews_placement_rating": 3.95,
+          "avg_total": 3.9,
+          "total_student": "21"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2024,
+          "logo": "screenshot_2023_02_04_1710061675510850.png",
+          "agencyId": 41,
+          "rankingOfCollege": 19,
+          "rankingOutOfTotalNoOfCollege": 30,
+          "agency": "IIRF"
+        }
+      ],
+      "singlePage": "0",
+      "url": "college/6916-national-institute-of-fashion-technology-nift-kolkata-kolkata",
+      "cutoff_data": [],
+      "tagline": "Best in Academics",
+      "placement": {
+        "average_salary": "400000",
+        "highest_salary": "820000",
+        "score_given": {
+          "score": 1782,
+          "out_of_score": 2000
+        }
+      },
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "college/6916-national-institute-of-fashion-technology-nift-kolkata-kolkata/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "collegedunia_2025_ranking1733467060.png",
+          "india_today_1569843914.png",
+          "the_week1569844170.png"
+        ],
+        "count": 5
+      },
+      "is_compare": true,
+      "listing_name": "",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "25",
+      "videoCount": "1",
+      "courseCount": 10,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Comp Labs",
+        "Sports",
+        "Medical",
+        "Library",
+        "Auditorium",
+        "Hostel",
+        "Cafeteria",
+        "Laboratory",
+        "Gym",
+        "Classrooms"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "6936",
+      "college_name": "Pearl Academy West Campus",
+      "college_short_form": "Pearl Academy West Campus New Delhi",
+      "state": "Delhi NCR",
+      "state_id": "10",
+      "city_id": "125",
+      "college_city": "New Delhi",
+      "logo": "public/college_data/images/logos/1731583194pearlacademylogo.png",
+      "cover": "public/college_data/images/appImage/1606650696Cover.jpg",
+      "approvals": [],
+      "major_stream_rating": "8.39",
+      "rating": "8.4",
+      "fees": [
+        {
+          "link": "courses-fees?slug=bachelor-of-design-bdes&course_type=Full-Time",
+          "fee": 779200,
+          "short_form": "B.Des",
+          "name": "B.Des - Bachelor of Design",
+          "count": 7,
+          "type": "First Year Fees",
+          "course_id": "3"
+        },
+        {
+          "link": "courses-fees?slug=master-of-design-mdes&course_type=Full-Time",
+          "fee": 651200,
+          "short_form": "M.Des",
+          "name": "M.Des - Master of Design",
+          "count": 7,
+          "type": "First Year Fees",
+          "course_id": "89"
+        }
+      ],
+      "reviewsData": {
+        "student": "brinda",
+        "studentStatus": null,
+        "avgRating": 3.8,
+        "defaultDesc": "I applied to this college as it seemed to be the right choice for exploring and also the great technology. But this college is so stuck on the syllabus that there is very little grout for exploration and making college life more experimental.\r\nThe cutting-edge technology this college has compared to the esteemed university life at Nift caught my interest.",
+        "totalStudent": "74",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 2,
+            "poor": 4,
+            "avg": 6,
+            "very_good": 41,
+            "excellent": 19,
+            "total": 72
+          },
+          "avg_reviews_academic_rating": 3.8125,
+          "avg_reviews_faculty_rating": 3.85,
+          "avg_reviews_infrastructure_rating": 3.925,
+          "avg_reviews_accommodation_food_rating": 3.6125,
+          "avg_reviews_social_life_rating": 3.8125,
+          "avg_reviews_placement_rating": 3.7125,
+          "avg_total": 3.8,
+          "total_student": "74"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2024,
+          "logo": "screenshot_2023_02_04_1710061675510850.png",
+          "agencyId": 41,
+          "rankingOfCollege": 13,
+          "rankingOutOfTotalNoOfCollege": 40,
+          "agency": "IIRF"
+        }
+      ],
+      "singlePage": "0",
+      "url": "college/6936-pearl-academy-west-campus-new-delhi",
+      "cutoff_data": [],
+      "tagline": "Best in Academics",
+      "placement": {
+        "average_salary": "0",
+        "highest_salary": "2027000",
+        "score_given": {
+          "score": 1811,
+          "out_of_score": 2000
+        }
+      },
+      "placement_percentage": "99",
+      "top_course": [],
+      "view_all_course": "college/6936-pearl-academy-west-campus-new-delhi/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "collegedunia_2025_ranking1733467060.png",
+          "india_today_1569843914.png",
+          "the_week1569844170.png"
+        ],
+        "count": 5
+      },
+      "is_compare": true,
+      "listing_name": "",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "12",
+      "videoCount": "6",
+      "courseCount": 16,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        }
+      },
+      "facilities": [
+        "Medical",
+        "Sports",
+        "Comp Labs",
+        "Laboratory",
+        "Library",
+        "Auditorium",
+        "Cafeteria",
+        "Classrooms",
+        "Wi-FI Campus",
+        "Hostel"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "28500",
+      "college_name": "CMR Engineering College - [CMREC]",
+      "college_short_form": "CMREC",
+      "state": "Telangana",
+      "state_id": "37",
+      "city_id": "8",
+      "college_city": "Hyderabad",
+      "logo": "public/college_data/images/logos/1593438888Logo.jpg",
+      "cover": "public/college_data/images/appImage/1593438888Cover.jpg",
+      "approvals": [
+        "AICTE",
+        "NBA"
+      ],
+      "major_stream_rating": "8.3896",
+      "rating": "8.4",
+      "fees": [
+        {
+          "link": "courses-fees?slug=bachelor-of-technology-btech&course_type=Full-Time",
+          "fee": 75000,
+          "short_form": "BE/B.Tech",
+          "name": "BE/B.Tech - Bachelor of Technology",
+          "count": 7,
+          "type": "First Year Fees",
+          "course_id": "18"
+        },
+        {
+          "link": "courses-fees?slug=master-of-technology-mtech&course_type=Full-Time",
+          "fee": 60000,
+          "short_form": "ME/M.Tech",
+          "name": "ME/M.Tech - Master of Technology",
+          "count": 2,
+          "type": "First Year Fees",
+          "course_id": "125"
+        }
+      ],
+      "reviewsData": {
+        "student": "Nunavath prashanth",
+        "studentStatus": null,
+        "avgRating": 4.3,
+        "defaultDesc": "Actually i didn't chose this college \nAs per my emcet rant i got this college \nBut i really like this location and the environment of this college it really peaceful area \nBut i really heartfully suggest my college to the inter students for b tech ",
+        "totalStudent": "470",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 0,
+            "poor": 7,
+            "avg": 17,
+            "very_good": 76,
+            "excellent": 326,
+            "total": 426
+          },
+          "avg_reviews_academic_rating": 4.35,
+          "avg_reviews_faculty_rating": 4.3,
+          "avg_reviews_infrastructure_rating": 4.45,
+          "avg_reviews_accommodation_food_rating": 4.2,
+          "avg_reviews_social_life_rating": 4.2,
+          "avg_reviews_placement_rating": 4.45,
+          "avg_total": 4.3,
+          "total_student": "470"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2020,
+          "logo": "innovation_nirf1686815546.png",
+          "agencyId": 38,
+          "rankingOfCollege": 26,
+          "rankingOutOfTotalNoOfCollege": 50,
+          "agency": "NIRF Innovation"
+        }
+      ],
+      "singlePage": "0",
+      "url": "college/28500-cmr-engineering-college-cmrec-hyderabad",
+      "cutoff_data": [],
+      "tagline": "Best in Infrastructure",
+      "placement": {
+        "average_salary": "600000",
+        "highest_salary": "4400000"
+      },
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "college/28500-cmr-engineering-college-cmrec-hyderabad/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "the_week1569844170.png",
+          "nirf1569843987.png",
+          "what_does_the_times_of_india_logo_stand_for_quora_india_emblam_602_2471600316640.jpg"
+        ],
+        "count": 4
+      },
+      "is_compare": true,
+      "listing_name": "CMREC",
+      "naac_grading": "A",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "66",
+      "videoCount": "1",
+      "courseCount": 16,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Medical",
+        "Hostel",
+        "Gym",
+        "Sports",
+        "Library",
+        "Laboratory",
+        "Cafeteria",
+        "Auditorium",
+        "Comp Labs",
+        "Classrooms",
+        "Transport"
+      ],
+      "distance": null
+    }
+  ],
+  "count": 20580,
+  "hasNext": true,
+  "similar_college": [
+    {
+      "courses": {
+        "name": "B.Des",
+        "display_name": "B.Des - Bachelor of Design",
+        "total_fees_per_yr": 198000,
+        "grand_total": "",
+        "link": "bachelor-of-design-bdes-product-design-9670"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4,
+        "review_count": "3032",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "14973308071443084987AMITYNOIDANEW.jpg",
+        "name": "Amity University",
+        "major_stream_rating": 4,
+        "url": "university/54797-amity-university-noida",
+        "id": "54797",
+        "review_count": "3032",
+        "logo": "14973308071413537745logo.jpg",
+        "area_name": "Sector 125",
+        "area_id": "852",
+        "city": "Noida",
+        "city_id": "562",
+        "state": "Uttar Pradesh",
+        "state_id": "33",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    },
+    {
+      "courses": {
+        "name": "Diploma in Hotel Management",
+        "display_name": "Diploma in Hotel Management",
+        "total_fees_per_yr": 75000,
+        "grand_total": 75000,
+        "link": "courses-fees?slug=diploma&course_type=Full-Time"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4.2,
+        "review_count": "215",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "1592586164Cover.png",
+        "name": "NIMS University",
+        "major_stream_rating": 9.5,
+        "url": "university/25833-nims-university-jaipur",
+        "id": "25833",
+        "review_count": "215",
+        "logo": "1619257690NimsUniversitylogo.png",
+        "city": "Jaipur",
+        "city_id": "450",
+        "state": "Rajasthan",
+        "state_id": "29",
+        "approved_by": null,
+        "tagline": "Best in Faculty"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Sc",
+        "display_name": "B.Sc - Bachelor of Science",
+        "total_fees_per_yr": 20000,
+        "grand_total": "",
+        "link": "courses-fees?course_id=8798"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 3.8,
+        "review_count": "21",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "54848_himalyan_new1.jpg",
+        "name": "Himalayan University - [HU]",
+        "major_stream_rating": 9.2,
+        "url": "university/54848-himalayan-university-hu-itanagar",
+        "id": "54848",
+        "review_count": "21",
+        "logo": "1422530635logo.jpg",
+        "city": "Itanagar",
+        "city_id": "35",
+        "state": "Arunachal Pradesh",
+        "state_id": "3",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Arch",
+        "display_name": "B.Arch - Bachelor of Architecture",
+        "total_fees_per_yr": "",
+        "grand_total": 2195000,
+        "link": "bachelor-of-architecture-barch-5653"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4.2,
+        "review_count": "1614",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "25617_MANIPAL.jpg",
+        "name": "Manipal Academy of Higher Education - [MAHE]",
+        "major_stream_rating": 9.1,
+        "url": "university/25617-manipal-academy-of-higher-education-mahe-manipal",
+        "id": "25617",
+        "review_count": "1614",
+        "logo": "1617277594image2.png",
+        "city": "Manipal",
+        "city_id": "9309",
+        "state": "Karnataka",
+        "state_id": "17",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Arch",
+        "display_name": "B.Arch - Bachelor of Architecture",
+        "total_fees_per_yr": 144000,
+        "grand_total": "",
+        "link": "bachelor-of-architecture-barch-5653"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4.1,
+        "review_count": "1261",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "1599193361PuCampus.jpg",
+        "name": "Parul University",
+        "major_stream_rating": 9.8,
+        "url": "university/55884-parul-university-vadodara",
+        "id": "55884",
+        "review_count": "1261",
+        "logo": "1750932264download6.jpg",
+        "city": "Vadodara",
+        "city_id": "154",
+        "state": "Gujarat",
+        "state_id": "12",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Arch",
+        "display_name": "B.Arch - Bachelor of Architecture",
+        "total_fees_per_yr": 285000,
+        "grand_total": "",
+        "link": "courses-fees?course_id=5653"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4,
+        "review_count": "3090",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "25896_SRM_APP.jpg",
+        "name": "SRM Institute of Science and Technology - [SRMIST]",
+        "major_stream_rating": 10,
+        "url": "university/25896-srm-institute-of-science-and-technology-srmist-chennai",
+        "id": "25896",
+        "review_count": "3090",
+        "logo": "15807262501569304335phpHattQO.png",
+        "city": "Chennai",
+        "city_id": "471",
+        "state": "Tamil Nadu",
+        "state_id": "31",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Des",
+        "display_name": "B.Des - Bachelor of Design",
+        "total_fees_per_yr": 249000,
+        "grand_total": "",
+        "link": "courses-fees?slug=bachelor-of-design-bdes&course_type=Full-Time"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4.2,
+        "review_count": "6150",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "1705314883unnamed.jpg",
+        "name": "Lovely Professional University - [LPU]",
+        "major_stream_rating": 9.7,
+        "url": "university/25787-lovely-professional-university-lpu-jalandhar",
+        "id": "25787",
+        "review_count": "6150",
+        "logo": "1744630559Screenshot20250414at16.47.48.png",
+        "city": "Jalandhar",
+        "city_id": "423",
+        "state": "Punjab",
+        "state_id": "28",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Com",
+        "display_name": "B.Com - Bachelor of Commerce",
+        "total_fees_per_yr": 8950,
+        "grand_total": "",
+        "link": "bachelor-of-commerce-bcom-accounting-and-finance-21657"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4.1,
+        "review_count": "1677",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "1491826680cvr.png",
+        "name": "Indira Gandhi National Open University - [IGNOU]",
+        "major_stream_rating": 9.6,
+        "url": "university/25451-indira-gandhi-national-open-university-ignou-new-delhi",
+        "id": "25451",
+        "review_count": "1677",
+        "logo": "1491826680logo.png",
+        "area_name": "Maidan Garhi",
+        "area_id": "116",
+        "city": "New Delhi",
+        "city_id": "125",
+        "state": "Delhi NCR",
+        "state_id": "10",
+        "approved_by": null,
+        "tagline": "Best in Faculty"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Com",
+        "display_name": "B.Com - Bachelor of Commerce",
+        "total_fees_per_yr": 30000,
+        "grand_total": "",
+        "link": "courses-fees?slug=bachelor-of-commerce-bcom-hons&course_type=Full-Time"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4.1,
+        "review_count": "207",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "1683652771Building1286x193px.jpg",
+        "name": "Vikrant University",
+        "major_stream_rating": 8.1,
+        "url": "university/60838-vikrant-university-gwalior",
+        "id": "60838",
+        "review_count": "207",
+        "logo": "1745054562Screenshot20250324113812.png",
+        "city": "Gwalior",
+        "city_id": "287",
+        "state": "Madhya Pradesh",
+        "state_id": "20",
+        "approved_by": null,
+        "tagline": "Best in Faculty"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Arch",
+        "display_name": "B.Arch - Bachelor of Architecture",
+        "total_fees_per_yr": 172000,
+        "grand_total": "",
+        "link": "courses-fees?course_id=5653"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4,
+        "review_count": "188",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "1587187529567446614912461580895842448414633288007680n.jpg",
+        "name": "MGM University - [MGMU]",
+        "major_stream_rating": 9.4,
+        "url": "university/60600-mgm-university-mgmu-aurangabad",
+        "id": "60600",
+        "review_count": "188",
+        "logo": "16034579041603439719Screenshot20201023132505.jpg",
+        "city": "Aurangabad",
+        "city_id": "70",
+        "state": "Maharashtra",
+        "state_id": "21",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    }
+  ],
+  "notificationData": {
+    "headIds": [
+      "57018",
+      "56090",
+      "63279",
+      "18908"
+    ]
+  },
+  "rankingHasCategory": false
+}

@@ -1,0 +1,2006 @@
+{
+  "canonicalUrl": "",
+  "fullUrl": "india-colleges",
+  "adsParams": {
+    "stream": "0",
+    "page": "listing"
+  },
+  "featured_colleges": [],
+  "has_text_ranking": false,
+  "colleges": [
+    {
+      "college_id": "10460",
+      "college_name": "Government Medical College",
+      "college_short_form": "GMC Surat",
+      "state": "Gujarat",
+      "state_id": "12",
+      "city_id": "152",
+      "college_city": "Surat",
+      "logo": "public/college_data/images/logos/1395297859Government Medical Colleges.png",
+      "cover": "public/college_data/images/appImage/10460_GMCSURAT_APP.jpg",
+      "approvals": [
+        "MCI"
+      ],
+      "major_stream_rating": "9.8128",
+      "rating": "9.8",
+      "fees": [
+        {
+          "link": "courses-fees?course_id=3079",
+          "fee": 25000,
+          "short_form": "MBBS",
+          "name": "MBBS - Bachelor of Medicine & Bachelor of Surgery",
+          "count": 1,
+          "type": "First Year Fees",
+          "course_id": "121"
+        },
+        {
+          "link": "courses-fees?slug=doctorate-of-medicine-md&course_type=Full-Time",
+          "fee": 30000,
+          "short_form": "MD",
+          "name": "MD - Doctor of Surgery",
+          "count": 18,
+          "type": "First Year Fees",
+          "course_id": "123"
+        }
+      ],
+      "reviewsData": {
+        "student": "Rishi Patel",
+        "studentStatus": null,
+        "avgRating": 4,
+        "defaultDesc": "The college is very well known and an old college with many alumni network settled in their life . It is a government medical College so the fees are also very much less. Whosoever i asked about this college they gave positive reviews.",
+        "totalStudent": "35",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 0,
+            "poor": 0,
+            "avg": 1,
+            "very_good": 13,
+            "excellent": 8,
+            "total": 22
+          },
+          "avg_reviews_academic_rating": 4.1,
+          "avg_reviews_faculty_rating": 3.95,
+          "avg_reviews_infrastructure_rating": 3.95,
+          "avg_reviews_accommodation_food_rating": 3.75,
+          "avg_reviews_social_life_rating": 4.05,
+          "avg_reviews_placement_rating": 4.15,
+          "avg_total": 4,
+          "total_student": "35"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2025,
+          "logo": "screenshot_2023_02_04_1710061675510850.png",
+          "agencyId": 41,
+          "rankingOfCollege": 35,
+          "rankingOutOfTotalNoOfCollege": 70,
+          "agency": "IIRF"
+        },
+        {
+          "year": 2025,
+          "logo": "collegedunia_2025_ranking1733467060.png",
+          "agencyId": 42,
+          "rankingOfCollege": 77,
+          "rankingOutOfTotalNoOfCollege": 522,
+          "agency": "Collegedunia"
+        }
+      ],
+      "singlePage": "0",
+      "url": "college/10460-government-medical-college-surat",
+      "cutoff_data": [],
+      "tagline": "Best in Placements",
+      "placement": false,
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "college/10460-government-medical-college-surat/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "collegedunia_2025_ranking1733467060.png",
+          "screenshot_2023_02_04_1710061675510850.png"
+        ],
+        "count": 2
+      },
+      "is_compare": false,
+      "listing_name": "GMC Surat",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "11",
+      "videoCount": "0",
+      "courseCount": 25,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Library",
+        "Laboratory",
+        "Cafeteria",
+        "Comp Labs",
+        "Sports",
+        "Medical",
+        "Hostel",
+        "Auditorium",
+        "Gym"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "18359",
+      "college_name": "Loyola Institute of Business Administration (LIBA)",
+      "college_short_form": "LIBA",
+      "state": "Tamil Nadu",
+      "state_id": "31",
+      "city_id": "471",
+      "college_city": "Chennai",
+      "logo": "public/college_data/images/logos/1707831743download28.jpg",
+      "cover": "public/college_data/images/appImage/1728028728LIBAFrontElevationwithnewlogo12.jpg",
+      "approvals": [
+        "AICTE",
+        "NBA",
+        "AACSB"
+      ],
+      "major_stream_rating": "9.8128",
+      "rating": "9.8",
+      "fees": [
+        {
+          "link": "courses-fees?slug=post-graduate-diploma-in-management-pgdm&course_type=Full-Time",
+          "fee": 998800,
+          "short_form": "MBA/PGDM",
+          "name": "MBA/PGDM - Master of Business Administration",
+          "count": 6,
+          "type": "First Year Fees",
+          "course_id": "120"
+        },
+        {
+          "link": "courses-fees?slug=executive-diploma-programme&course_type=Part-Time",
+          "fee": 128428,
+          "short_form": "PG Diploma in Management",
+          "name": "PG Diploma in Management",
+          "count": 4,
+          "type": "Total Fees",
+          "course_id": "149"
+        }
+      ],
+      "reviewsData": {
+        "student": "Archana Vishal Kaklij",
+        "studentStatus": null,
+        "avgRating": 4.4,
+        "defaultDesc": "I applied directly to this college as my mentor directed me.\r\nThis course requires any bachelor degree  with first class. \r\nAdmission process was is for me as i take admission through upgrad.\r\nI take reviews of LIBA from my Chennai friends and took my admission",
+        "totalStudent": "33",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 0,
+            "poor": 20,
+            "avg": 0,
+            "very_good": 6,
+            "excellent": 6,
+            "total": 32
+          },
+          "avg_reviews_academic_rating": 4.35,
+          "avg_reviews_faculty_rating": 4.4,
+          "avg_reviews_infrastructure_rating": 4.25,
+          "avg_reviews_accommodation_food_rating": 4.25,
+          "avg_reviews_social_life_rating": 4.65,
+          "avg_reviews_placement_rating": 4.5,
+          "avg_total": 4.4,
+          "total_student": "33"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2019,
+          "logo": "resize_1600160678372292574financialexpresslogo1600160698.png",
+          "agencyId": 18,
+          "rankingOfCollege": 36,
+          "rankingOutOfTotalNoOfCollege": 50,
+          "agency": "Financial Express"
+        }
+      ],
+      "singlePage": "0",
+      "url": "college/18359-loyola-institute-of-business-administration-liba-chennai",
+      "cutoff_data": [],
+      "tagline": "Best in Social Life",
+      "placement": {
+        "average_salary": "1100000",
+        "highest_salary": "2000000",
+        "placement_score": {
+          "score": 297,
+          "out_of_score": 1000
+        },
+        "score_given": {
+          "score": 1378,
+          "out_of_score": 2000
+        }
+      },
+      "placement_percentage": "100",
+      "top_course": [],
+      "view_all_course": "college/18359-loyola-institute-of-business-administration-liba-chennai/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "collegedunia_2025_ranking1733467060.png",
+          "nirf1569843987.png",
+          "outlook1569844006.png"
+        ],
+        "count": 8
+      },
+      "is_compare": true,
+      "listing_name": "LIBA",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "46",
+      "videoCount": "1",
+      "courseCount": 34,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        },
+        "community": {
+          "name": "Community",
+          "tooltip": " - community"
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Comp Labs",
+        "Sports",
+        "Medical",
+        "Cafeteria",
+        "Library",
+        "Auditorium",
+        "Hostel",
+        "Classrooms",
+        "Security"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "59202",
+      "college_name": "Indian Institute of Information Technology - [IIIT]",
+      "college_short_form": "IIIT Bhagalpur",
+      "state": "Bihar",
+      "state_id": "5",
+      "city_id": "9210",
+      "college_city": "Bhagalpur",
+      "logo": "public/college_data/images/logos/1504357254150dpi.png",
+      "cover": "public/college_data/images/appImage/1504357254cvr.png",
+      "approvals": [
+        "AICTE"
+      ],
+      "major_stream_rating": "9.8128",
+      "rating": "9.8",
+      "fees": [
+        {
+          "link": "courses-fees?slug=bachelor-of-technology-btech&course_type=Full-Time",
+          "fee": 294738,
+          "short_form": "BE/B.Tech",
+          "name": "BE/B.Tech - Bachelor of Technology",
+          "count": 5,
+          "type": "First Year Fees",
+          "course_id": "18"
+        },
+        {
+          "link": "courses-fees?slug=master-of-technology-mtech&course_type=Full-Time",
+          "fee": 142200,
+          "short_form": "ME/M.Tech",
+          "name": "ME/M.Tech - Master of Technology",
+          "count": 10,
+          "type": "First Year Fees",
+          "course_id": "125"
+        }
+      ],
+      "reviewsData": {
+        "student": "Rahul verma",
+        "studentStatus": null,
+        "avgRating": 4,
+        "defaultDesc": "My college: IIIT BHAGALPUR is a Institute of National Importance, so it was great to choose it. I choosed ECE branch as per my interest in circuit designs. Admission are done on the basis of JEE rank. And one need to join Josaa or Csab councilling to get this college allotted. Senior are very supportive and helpful. They organised many events for junior. ",
+        "totalStudent": "98",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 0,
+            "poor": 0,
+            "avg": 8,
+            "very_good": 33,
+            "excellent": 45,
+            "total": 86
+          },
+          "avg_reviews_academic_rating": 4.05,
+          "avg_reviews_faculty_rating": 4.05,
+          "avg_reviews_infrastructure_rating": 3.9,
+          "avg_reviews_accommodation_food_rating": 4.05,
+          "avg_reviews_social_life_rating": 3.7,
+          "avg_reviews_placement_rating": 4.25,
+          "avg_total": 4,
+          "total_student": "98"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2023,
+          "logo": "india_today_1569843914.png",
+          "agencyId": 17,
+          "rankingOfCollege": 40,
+          "rankingOutOfTotalNoOfCollege": 281,
+          "agency": "Indiatoday"
+        }
+      ],
+      "singlePage": "0",
+      "url": "university/59202-indian-institute-of-information-technology-iiit-bhagalpur",
+      "cutoff_data": [],
+      "tagline": "Best in Placements",
+      "placement": {
+        "average_salary": "957000",
+        "highest_salary": "8300000",
+        "placement_score": {
+          "score": 504,
+          "out_of_score": 1000
+        },
+        "score_given": {
+          "score": 940,
+          "out_of_score": 2000
+        }
+      },
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "university/59202-indian-institute-of-information-technology-iiit-bhagalpur/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "collegedunia_2025_ranking1733467060.png",
+          "india_today_1569843914.png"
+        ],
+        "count": 2
+      },
+      "is_compare": false,
+      "listing_name": "IIIT Bhagalpur",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "42",
+      "videoCount": "0",
+      "courseCount": 23,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Medical",
+        "Sports",
+        "Comp Labs",
+        "Laboratory",
+        "Library",
+        "Auditorium",
+        "Cafeteria",
+        "Classrooms",
+        "Hostel"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "25606",
+      "college_name": "Jain University",
+      "college_short_form": "Jain University Bangalore",
+      "state": "Karnataka",
+      "state_id": "17",
+      "city_id": "227",
+      "college_city": "Bangalore",
+      "logo": "public/college_data/images/logos/1471861333Capture.jpg1.jpg",
+      "cover": "public/college_data/images/appImage/1578118393jgi.jpg",
+      "approvals": [
+        "AICTE",
+        "CRISIL",
+        "UGC",
+        "NBA",
+        "AIU"
+      ],
+      "major_stream_rating": "9.8122",
+      "rating": "9.8",
+      "fees": [
+        {
+          "link": "courses-fees?slug=bachelor-of-technology-btech&course_type=Full-Time",
+          "fee": 225000,
+          "short_form": "BE/B.Tech",
+          "name": "BE/B.Tech - Bachelor of Technology",
+          "count": 30,
+          "type": "First Year Fees",
+          "course_id": "18"
+        },
+        {
+          "link": "courses-fees?slug=master-of-technology-mtech&course_type=Full-Time",
+          "fee": 175000,
+          "short_form": "ME/M.Tech",
+          "name": "ME/M.Tech - Master of Technology",
+          "count": 16,
+          "type": "First Year Fees",
+          "course_id": "125"
+        }
+      ],
+      "reviewsData": {
+        "student": "Karesh S",
+        "studentStatus": null,
+        "avgRating": 3.9,
+        "defaultDesc": "I applied for a meeting your city Jain University I got VIT Andhra Pradesh and I don't like need Andhra Pradesh because I didn't seen that it be a good option for 35 lakhs but some more the Amity University okay but it's like 16 lakh tuition were on so that they don't also have some .",
+        "totalStudent": "944",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 10,
+            "poor": 39,
+            "avg": 66,
+            "very_good": 356,
+            "excellent": 286,
+            "total": 757
+          },
+          "avg_reviews_academic_rating": 4.06154,
+          "avg_reviews_faculty_rating": 4.00769,
+          "avg_reviews_infrastructure_rating": 3.95769,
+          "avg_reviews_accommodation_food_rating": 3.38182,
+          "avg_reviews_social_life_rating": 4.077275,
+          "avg_reviews_placement_rating": 3.866665,
+          "avg_total": 3.9,
+          "total_student": "944"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2025,
+          "logo": "india_today_1569843914.png",
+          "agencyId": 17,
+          "rankingOfCollege": 8,
+          "rankingOutOfTotalNoOfCollege": 77,
+          "agency": "Indiatoday"
+        },
+        {
+          "year": 2025,
+          "logo": "nirf1569843987.png",
+          "category_ranking": null,
+          "agencyId": 13,
+          "rankingOfCollege": 62,
+          "rankingOutOfTotalNoOfCollege": 200,
+          "agency": "NIRF"
+        }
+      ],
+      "singlePage": "0",
+      "url": "university/25606-jain-university-bangalore",
+      "cutoff_data": [],
+      "tagline": "Best in Academics",
+      "placement": {
+        "average_salary": "620000",
+        "highest_salary": "4200000",
+        "score_given": {
+          "score": 1499,
+          "out_of_score": 2000
+        }
+      },
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "university/25606-jain-university-bangalore/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "collegedunia_2025_ranking1733467060.png",
+          "india_today_1569843914.png",
+          "nirf1569843987.png"
+        ],
+        "count": 6
+      },
+      "is_compare": true,
+      "listing_name": "Jain University Bangalore",
+      "naac_grading": "A++",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "83",
+      "videoCount": "13",
+      "courseCount": 341,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "department": {
+          "name": "Department",
+          "tooltip": " - associated department"
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        },
+        "affiliated-colleges": {
+          "name": "Affiliated Colleges",
+          "tooltip": " - Affiliated Colleges "
+        },
+        "compare": {
+          "name": "College Compare",
+          "tooltip": ""
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Library",
+        "Laboratory",
+        "Comp Labs",
+        "Medical",
+        "Auditorium",
+        "Cafeteria",
+        "Transport",
+        "Sports",
+        "Gym",
+        "Classrooms",
+        "Hostel",
+        "Wi-FI Campus",
+        "Security"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "60729",
+      "college_name": "Dr. B.R. Ambedkar National Law University -[DBRANLU]",
+      "college_short_form": "DBRANLU Sonepat",
+      "state": "Haryana",
+      "state_id": "13",
+      "city_id": "175",
+      "college_city": "Sonepat",
+      "logo": "public/college_data/images/logos/1592995312IMG20190614WA0048.jpg",
+      "cover": "public/college_data/images/appImage/1592995222Academic1.jpg",
+      "approvals": [
+        "BCI",
+        "UGC"
+      ],
+      "major_stream_rating": "9.8108",
+      "rating": "9.8",
+      "fees": [
+        {
+          "link": "courses-fees?course_id=4951",
+          "fee": 148500,
+          "short_form": "BA/BBA LLB",
+          "name": "BA/BBA LLB Bachelor of Arts LLB",
+          "count": 1,
+          "type": "First Year Fees",
+          "course_id": "211"
+        },
+        {
+          "link": "courses-fees?course_id=4948",
+          "fee": 116000,
+          "short_form": "LLM",
+          "name": "LLM - Master of Laws",
+          "count": 1,
+          "type": "First Year Fees",
+          "course_id": "85"
+        }
+      ],
+      "reviewsData": {
+        "student": "JASMINE SETHI",
+        "studentStatus": null,
+        "avgRating": 3.5,
+        "defaultDesc": "I did not apply for any other college. I gave the CLAT exam in 2022 and got selected for National Law University. No i did not apply anywhere else either. Admission of on the basis CLAT exam conducted by Consortium. ",
+        "totalStudent": "20",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 0,
+            "poor": 0,
+            "avg": 2,
+            "very_good": 7,
+            "excellent": 1,
+            "total": 10
+          },
+          "avg_reviews_academic_rating": 3.75,
+          "avg_reviews_faculty_rating": 3.5,
+          "avg_reviews_infrastructure_rating": 3.9,
+          "avg_reviews_accommodation_food_rating": 3.9,
+          "avg_reviews_social_life_rating": 0,
+          "avg_reviews_placement_rating": 2.6,
+          "avg_total": 3.5,
+          "total_student": "20"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2025,
+          "logo": "screenshot_2023_02_04_1710061675510850.png",
+          "agencyId": 41,
+          "rankingOfCollege": 18,
+          "rankingOutOfTotalNoOfCollege": 40,
+          "agency": "IIRF"
+        },
+        {
+          "year": 2025,
+          "logo": "collegedunia_2025_ranking1733467060.png",
+          "agencyId": 42,
+          "rankingOfCollege": 79,
+          "rankingOutOfTotalNoOfCollege": 102,
+          "agency": "Collegedunia"
+        }
+      ],
+      "singlePage": "0",
+      "url": "university/60729-dr-br-ambedkar-national-law-university-dbranlu-sonepat",
+      "cutoff_data": [],
+      "tagline": "Best in Infrastructure",
+      "placement": false,
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "university/60729-dr-br-ambedkar-national-law-university-dbranlu-sonepat/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "collegedunia_2025_ranking1733467060.png",
+          "screenshot_2023_02_04_1710061675510850.png",
+          "outlook1569844006.png"
+        ],
+        "count": 3
+      },
+      "is_compare": false,
+      "listing_name": "",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "18",
+      "videoCount": "0",
+      "courseCount": 4,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        }
+      },
+      "facilities": [
+        "Hostel",
+        "Library",
+        "Classrooms",
+        "Medical",
+        "Sports",
+        "Auditorium"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "18965",
+      "college_name": "Symbiosis Institute of Digital and Telecom Management - [SIDTM]",
+      "college_short_form": "Symbiosis Institute of Digital and Telecom Management Pune",
+      "state": "Maharashtra",
+      "state_id": "21",
+      "city_id": "344",
+      "college_city": "Pune",
+      "logo": "public/college_data/images/logos/1569932173logosidtm1.png",
+      "cover": "public/college_data/images/appImage/1507355423ban2.jpg",
+      "approvals": [
+        "AICTE"
+      ],
+      "major_stream_rating": "9.8104",
+      "rating": "9.8",
+      "fees": [
+        {
+          "link": "courses-fees?course_id=18375",
+          "fee": 825000,
+          "short_form": "MBA/PGDM",
+          "name": "MBA/PGDM - Master of Business Administration",
+          "count": 1,
+          "type": "First Year Fees",
+          "course_id": "120"
+        }
+      ],
+      "reviewsData": {
+        "student": "Soniya",
+        "studentStatus": null,
+        "avgRating": 4.5,
+        "defaultDesc": "SIDTM accepts SNAP exams which students can attempt up to 3 times a year. Last year cut-off for SIDTM was approximately 80+ percentile. This year all 3 slots will be conducted in December on the 10th, 17th and 21st of December 2023.",
+        "totalStudent": "62",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 0,
+            "poor": 2,
+            "avg": 0,
+            "very_good": 12,
+            "excellent": 45,
+            "total": 59
+          },
+          "avg_reviews_academic_rating": 4.5,
+          "avg_reviews_faculty_rating": 4.45,
+          "avg_reviews_infrastructure_rating": 4.6,
+          "avg_reviews_accommodation_food_rating": 4.4,
+          "avg_reviews_social_life_rating": 4.35,
+          "avg_reviews_placement_rating": 4.45,
+          "avg_total": 4.5,
+          "total_student": "62"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2025,
+          "logo": "outlook1569844006.png",
+          "agencyId": 28,
+          "rankingOfCollege": 19,
+          "rankingOutOfTotalNoOfCollege": 52,
+          "agency": "Outlook"
+        }
+      ],
+      "singlePage": "0",
+      "url": "college/18965-symbiosis-institute-of-digital-and-telecom-management-sidtm-pune",
+      "cutoff_data": [],
+      "tagline": "Best in Infrastructure",
+      "placement": {
+        "average_salary": "1321000",
+        "highest_salary": "2904000",
+        "placement_score": {
+          "score": 364,
+          "out_of_score": 1000
+        },
+        "score_given": {
+          "score": 1378,
+          "out_of_score": 2000
+        }
+      },
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "college/18965-symbiosis-institute-of-digital-and-telecom-management-sidtm-pune/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "collegedunia_2025_ranking1733467060.png",
+          "outlook1569844006.png",
+          "the_week1569844170.png"
+        ],
+        "count": 4
+      },
+      "is_compare": false,
+      "listing_name": "",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "113",
+      "videoCount": "0",
+      "courseCount": 1,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Medical",
+        "Library",
+        "Cafeteria",
+        "Auditorium",
+        "Sports",
+        "Hostel",
+        "Laboratory",
+        "Security",
+        "Classrooms",
+        "Wi-FI Campus"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "28199",
+      "college_name": "Indian Institute of Information Technology Design & Manufacturing - [IIITDM]",
+      "college_short_form": "IIITDM Kancheepuram",
+      "state": "Tamil Nadu",
+      "state_id": "31",
+      "city_id": "471",
+      "college_city": "Chennai",
+      "logo": "public/college_data/images/logos/1413015788download (1).jpg",
+      "cover": "public/college_data/images/appImage/28199_IIIT.jpg",
+      "approvals": [
+        "AICTE"
+      ],
+      "major_stream_rating": "9.8104",
+      "rating": "9.8",
+      "fees": [
+        {
+          "link": "courses-fees?slug=bachelor-of-technology-btech-master-of-technology-mtech&course_type=Full-Time",
+          "fee": 195200,
+          "short_form": "BE/B.Tech",
+          "name": "BE/B.Tech - Bachelor of Technology",
+          "count": 12,
+          "type": "First Year Fees",
+          "course_id": "18"
+        },
+        {
+          "link": "courses-fees?slug=master-of-technology-mtech&course_type=Full-Time",
+          "fee": 115600,
+          "short_form": "ME/M.Tech",
+          "name": "ME/M.Tech - Master of Technology",
+          "count": 7,
+          "type": "First Year Fees",
+          "course_id": "125"
+        }
+      ],
+      "reviewsData": {
+        "student": "Lokesh Bapu Sobale",
+        "studentStatus": null,
+        "avgRating": 4.1,
+        "defaultDesc": "I got this collage from jossa counseling. I scored 97.8 percentile in jee mains and my rank was 33000. My preferences was cs branch but i dont have required rank. NIT would have be a better option. \nAdmission process was lengthy and full of documents and papers. All name and information is properly verified.",
+        "totalStudent": "100",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 1,
+            "poor": 1,
+            "avg": 7,
+            "very_good": 42,
+            "excellent": 45,
+            "total": 96
+          },
+          "avg_reviews_academic_rating": 4.1,
+          "avg_reviews_faculty_rating": 4.05,
+          "avg_reviews_infrastructure_rating": 4.3,
+          "avg_reviews_accommodation_food_rating": 4.1,
+          "avg_reviews_social_life_rating": 4.25,
+          "avg_reviews_placement_rating": 3.6,
+          "avg_total": 4.1,
+          "total_student": "100"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2023,
+          "logo": "innovation_nirf1686815546.png",
+          "agencyId": 38,
+          "rankingOfCollege": 8,
+          "rankingOutOfTotalNoOfCollege": 312,
+          "agency": "NIRF Innovation"
+        }
+      ],
+      "singlePage": "0",
+      "url": "college/28199-indian-institute-of-information-technology-design-and-manufacturing-iiitdm-chennai",
+      "cutoff_data": [],
+      "tagline": "Best in Infrastructure",
+      "placement": {
+        "average_salary": "1419000",
+        "highest_salary": "3164200",
+        "placement_score": {
+          "score": 451,
+          "out_of_score": 1000
+        },
+        "score_given": {
+          "score": 937,
+          "out_of_score": 2000
+        }
+      },
+      "placement_percentage": "73",
+      "top_course": [],
+      "view_all_course": "college/28199-indian-institute-of-information-technology-design-and-manufacturing-iiitdm-chennai/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "collegedunia_2025_ranking1733467060.png",
+          "nirf1569843987.png",
+          "screenshot_2023_02_04_1710061675510850.png"
+        ],
+        "count": 5
+      },
+      "is_compare": false,
+      "listing_name": "IIITDM Kancheepuram",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "71",
+      "videoCount": "0",
+      "courseCount": 25,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Comp Labs",
+        "Sports",
+        "Gym",
+        "Medical",
+        "Cafeteria",
+        "Laboratory",
+        "Library",
+        "Auditorium",
+        "Hostel"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "61391",
+      "college_name": "All India Institute of Medical Sciences - [AIIMS]",
+      "college_short_form": "AIIMS Deoghar",
+      "state": "Jharkhand",
+      "state_id": "16",
+      "city_id": "208",
+      "college_city": "Deoghar",
+      "logo": "public/college_data/images/logos/1600340998AllIndiaInstituteofMedicalSciencesDeogharLogo.png",
+      "cover": "public/college_data/images/appImage/1600341365aiims1.jpg",
+      "approvals": [],
+      "major_stream_rating": "9.8104",
+      "rating": "9.8",
+      "fees": [
+        {
+          "link": "bachelor-of-medicine-bachelor-of-surgery-mbbs-3079",
+          "fee": 1848,
+          "short_form": "MBBS",
+          "name": "MBBS - Bachelor of Medicine & Bachelor of Surgery",
+          "count": 1,
+          "type": "First Year Fees",
+          "course_id": "121"
+        },
+        {
+          "link": "courses-fees?slug=doctorate-of-medicine-md&course_type=Full-Time",
+          "fee": 1687,
+          "short_form": "MD",
+          "name": "MD - Doctor of Surgery",
+          "count": 19,
+          "type": "First Year Fees",
+          "course_id": "123"
+        }
+      ],
+      "reviewsData": {
+        "student": "Student",
+        "studentStatus": null,
+        "avgRating": 3.8,
+        "defaultDesc": "1- I applied for MGMMC INDORE but I resigned paying 2 lacs penalty. As the college infrastructure and academics is very poor as compared to AIIMS Deoghar.\r\n2 I never got rejected even I rejected some of the colleges.\r\n3 Eligibility - Neet cutoff is the primary Eligibility\r\nOthers are 50% in PCB\r\nAdmission vis done by MCC and the procedure is smooth.",
+        "totalStudent": "23",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 0,
+            "poor": 0,
+            "avg": 0,
+            "very_good": 0,
+            "excellent": 0,
+            "total": 0
+          },
+          "avg_reviews_academic_rating": 3.8,
+          "avg_reviews_faculty_rating": 4.25,
+          "avg_reviews_infrastructure_rating": 3.45,
+          "avg_reviews_accommodation_food_rating": 3.65,
+          "avg_reviews_social_life_rating": 0,
+          "avg_reviews_placement_rating": 0,
+          "avg_total": 3.8,
+          "total_student": "23"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2025,
+          "logo": "screenshot_2023_02_04_1710061675510850.png",
+          "agencyId": 41,
+          "rankingOfCollege": 46,
+          "rankingOutOfTotalNoOfCollege": 70,
+          "agency": "IIRF"
+        },
+        {
+          "year": 2025,
+          "logo": "collegedunia_2025_ranking1733467060.png",
+          "agencyId": 42,
+          "rankingOfCollege": 78,
+          "rankingOutOfTotalNoOfCollege": 522,
+          "agency": "Collegedunia"
+        }
+      ],
+      "singlePage": "0",
+      "url": "university/61391-all-india-institute-of-medical-sciences-aiims-deoghar",
+      "cutoff_data": [],
+      "tagline": "Best in Academics",
+      "placement": false,
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "university/61391-all-india-institute-of-medical-sciences-aiims-deoghar/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "collegedunia_2025_ranking1733467060.png",
+          "screenshot_2023_02_04_1710061675510850.png"
+        ],
+        "count": 2
+      },
+      "is_compare": false,
+      "listing_name": "AIIMS Deoghar",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "17",
+      "videoCount": "0",
+      "courseCount": 43,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [],
+      "distance": null
+    },
+    {
+      "college_id": "25798",
+      "college_name": "Banasthali Vidyapith",
+      "college_short_form": "Banasthali Vidyapith Jaipur",
+      "state": "Rajasthan",
+      "state_id": "29",
+      "city_id": "450",
+      "college_city": "Jaipur",
+      "logo": "public/college_data/images/logos/1471871884Logo.gif",
+      "cover": "public/college_data/images/appImage/1649160275Screenshot219.png",
+      "approvals": [
+        "UGC"
+      ],
+      "major_stream_rating": "9.8098",
+      "rating": "9.8",
+      "fees": [
+        {
+          "link": "bachelor-of-science-bsc-biotechnology-3989",
+          "fee": 89000,
+          "short_form": "B.Sc",
+          "name": "B.Sc - Bachelor of Science",
+          "count": 26,
+          "type": "First Year Fees",
+          "course_id": "6"
+        },
+        {
+          "link": "courses-fees?slug=phd&course_type=Full-Time",
+          "fee": 123500,
+          "short_form": "M.Phil/Ph.D in Science",
+          "name": "M.Phil/Ph.D in Science",
+          "count": 8,
+          "type": "First Year Fees",
+          "course_id": "109"
+        }
+      ],
+      "reviewsData": {
+        "student": "Samridhi",
+        "studentStatus": null,
+        "avgRating": 4.2,
+        "defaultDesc": "I applied to a bunch of colleges and the reason i didnt take them because the seats for CSE were already filled and i wanted to get a seat in my desired branch on my own. I chose banasthali because for one i was getiing my desired branch as well as the fees was cheaper than any college and because the safety they provided as a female student in india.\nThe admission process is very simple , the tentaive rank that you get is 50% board marks and the other 50 the marks you got in the entrance exam. the eligibility criteria is 60% in PCM.",
+        "totalStudent": "486",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 12,
+            "poor": 75,
+            "avg": 15,
+            "very_good": 106,
+            "excellent": 176,
+            "total": 384
+          },
+          "avg_reviews_academic_rating": 4.2,
+          "avg_reviews_faculty_rating": 4.35,
+          "avg_reviews_infrastructure_rating": 4.25,
+          "avg_reviews_accommodation_food_rating": 4.05,
+          "avg_reviews_social_life_rating": 4.4,
+          "avg_reviews_placement_rating": 4,
+          "avg_total": 4.2,
+          "total_student": "486"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2025,
+          "logo": "india_today_1569843914.png",
+          "agencyId": 17,
+          "rankingOfCollege": 6,
+          "rankingOutOfTotalNoOfCollege": 77,
+          "agency": "Indiatoday"
+        },
+        {
+          "year": 2025,
+          "logo": "nirf1569843987.png",
+          "category_ranking": null,
+          "agencyId": 13,
+          "rankingOfCollege": 66,
+          "rankingOutOfTotalNoOfCollege": 200,
+          "agency": "NIRF"
+        },
+        {
+          "year": 2025,
+          "logo": "innovation_nirf1686815546.png",
+          "agencyId": 38,
+          "rankingOfCollege": 11,
+          "rankingOutOfTotalNoOfCollege": 50,
+          "agency": "NIRF Innovation"
+        }
+      ],
+      "singlePage": "0",
+      "url": "university/25798-banasthali-vidyapith-jaipur",
+      "cutoff_data": [],
+      "tagline": "Best in Faculty",
+      "placement": {
+        "average_salary": "360000",
+        "highest_salary": "520000",
+        "placement_score": {
+          "score": 116,
+          "out_of_score": 1000
+        },
+        "score_given": {
+          "score": 664,
+          "out_of_score": 2000
+        }
+      },
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "university/25798-banasthali-vidyapith-jaipur/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "collegedunia_2025_ranking1733467060.png",
+          "india_today_1569843914.png",
+          "nirf1569843987.png"
+        ],
+        "count": 9
+      },
+      "is_compare": true,
+      "listing_name": "",
+      "naac_grading": "A++",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "44",
+      "videoCount": "1",
+      "courseCount": 145,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "department": {
+          "name": "Department",
+          "tooltip": " - associated department"
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        },
+        "compare": {
+          "name": "College Compare",
+          "tooltip": ""
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Comp Labs",
+        "Sports",
+        "Medical",
+        "Library",
+        "Auditorium",
+        "Hostel",
+        "Cafeteria",
+        "Laboratory",
+        "Banks"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "5637",
+      "college_name": "National Institute of Agricultural Extension Management - [MANAGE]",
+      "college_short_form": "MANAGE Hyderabad",
+      "state": "Telangana",
+      "state_id": "37",
+      "city_id": "8",
+      "college_city": "Hyderabad",
+      "logo": "public/college_data/images/logos/1486532416logo5.png",
+      "cover": "public/college_data/images/appImage/1486532416cvr5.png",
+      "approvals": [
+        "AICTE",
+        "NBA"
+      ],
+      "major_stream_rating": "9.808",
+      "rating": "9.8",
+      "fees": [
+        {
+          "link": "post-graduate-diploma-in-agri-business-management-pgdm-abm-6703",
+          "fee": 900000,
+          "short_form": "MBA/PGDM",
+          "name": "MBA/PGDM - Master of Business Administration",
+          "count": 1,
+          "type": "Total Fees",
+          "course_id": "120"
+        },
+        {
+          "link": "courses-fees?slug=post-graduate-diploma&course_type=Full-Time",
+          "fee": 15000,
+          "short_form": "PG Diploma in Management",
+          "name": "PG Diploma in Management",
+          "count": 2,
+          "type": "Total Fees",
+          "course_id": "149"
+        }
+      ],
+      "reviewsData": {
+        "student": "Nikhilkumar G R",
+        "studentStatus": null,
+        "avgRating": 4.4,
+        "defaultDesc": "Eligibility of the course is B.Sc (Hons) Agriculture and allied sector.\r\nApplication form we need to submit in MANAGE website.\r\nApplication fee 2000 and application date on december. \r\nCast reservations \r\nCAT exam and exam in november. Exam is very difficult\r\nThey need to prepare for GD and PI",
+        "totalStudent": "23",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 0,
+            "poor": 4,
+            "avg": 0,
+            "very_good": 1,
+            "excellent": 5,
+            "total": 10
+          },
+          "avg_reviews_academic_rating": 4.45,
+          "avg_reviews_faculty_rating": 4.45,
+          "avg_reviews_infrastructure_rating": 4.45,
+          "avg_reviews_accommodation_food_rating": 4.05,
+          "avg_reviews_social_life_rating": 4.3,
+          "avg_reviews_placement_rating": 4.5,
+          "avg_total": 4.4,
+          "total_student": "23"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2025,
+          "logo": "nirf1569843987.png",
+          "category_ranking": null,
+          "agencyId": 13,
+          "rankingOfCollege": 95,
+          "rankingOutOfTotalNoOfCollege": 125,
+          "agency": "NIRF"
+        },
+        {
+          "year": 2025,
+          "logo": "outlook1569844006.png",
+          "agencyId": 28,
+          "rankingOfCollege": 19,
+          "rankingOutOfTotalNoOfCollege": 25,
+          "agency": "Outlook"
+        },
+        {
+          "year": 2025,
+          "logo": "screenshot_2023_02_04_1710061675510850.png",
+          "agencyId": 41,
+          "rankingOfCollege": 35,
+          "rankingOutOfTotalNoOfCollege": 100,
+          "agency": "IIRF"
+        },
+        {
+          "year": 2025,
+          "logo": "collegedunia_2025_ranking1733467060.png",
+          "agencyId": 42,
+          "rankingOfCollege": 81,
+          "rankingOutOfTotalNoOfCollege": 371,
+          "agency": "Collegedunia"
+        }
+      ],
+      "singlePage": "0",
+      "url": "college/5637-national-institute-of-agricultural-extension-management-manage-hyderabad",
+      "cutoff_data": [],
+      "tagline": "Best in Placements",
+      "placement": {
+        "average_salary": "1216000",
+        "highest_salary": "4500000",
+        "placement_score": {
+          "score": 344,
+          "out_of_score": 1000
+        },
+        "score_given": {
+          "score": 1374,
+          "out_of_score": 2000
+        }
+      },
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "college/5637-national-institute-of-agricultural-extension-management-manage-hyderabad/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "collegedunia_2025_ranking1733467060.png",
+          "nirf1569843987.png",
+          "outlook1569844006.png"
+        ],
+        "count": 7
+      },
+      "is_compare": false,
+      "listing_name": "MANAGE Hyderabad",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "56",
+      "videoCount": "1",
+      "courseCount": 3,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Medical",
+        "Sports",
+        "Comp Labs",
+        "Laboratory",
+        "Library",
+        "Auditorium",
+        "Cafeteria",
+        "Classrooms",
+        "Hostel"
+      ],
+      "distance": null
+    }
+  ],
+  "count": 20580,
+  "hasNext": true,
+  "similar_college": [
+    {
+      "courses": {
+        "name": "BE/B.Tech",
+        "display_name": "BE/B.Tech - Bachelor of Technology",
+        "total_fees_per_yr": 413000,
+        "grand_total": "",
+        "link": "courses-fees?slug=bachelor-of-technology-btech&course_type=Full-Time"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4,
+        "review_count": "3032",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "14973308071443084987AMITYNOIDANEW.jpg",
+        "name": "Amity University",
+        "major_stream_rating": 4,
+        "url": "university/54797-amity-university-noida",
+        "id": "54797",
+        "review_count": "3032",
+        "logo": "14973308071413537745logo.jpg",
+        "area_name": "Sector 125",
+        "area_id": "852",
+        "city": "Noida",
+        "city_id": "562",
+        "state": "Uttar Pradesh",
+        "state_id": "33",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Sc",
+        "display_name": "B.Sc - Bachelor of Science",
+        "total_fees_per_yr": 60000,
+        "grand_total": "",
+        "link": "courses-fees?slug=bachelor-of-science-bsc&course_type=Full-Time"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4.2,
+        "review_count": "215",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "1592586164Cover.png",
+        "name": "NIMS University",
+        "major_stream_rating": 9.5,
+        "url": "university/25833-nims-university-jaipur",
+        "id": "25833",
+        "review_count": "215",
+        "logo": "1619257690NimsUniversitylogo.png",
+        "city": "Jaipur",
+        "city_id": "450",
+        "state": "Rajasthan",
+        "state_id": "29",
+        "approved_by": null,
+        "tagline": "Best in Faculty"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Sc",
+        "display_name": "B.Sc - Bachelor of Science",
+        "total_fees_per_yr": 20000,
+        "grand_total": "",
+        "link": "courses-fees?course_id=8798"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 3.8,
+        "review_count": "21",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "54848_himalyan_new1.jpg",
+        "name": "Himalayan University - [HU]",
+        "major_stream_rating": 9.2,
+        "url": "university/54848-himalayan-university-hu-itanagar",
+        "id": "54848",
+        "review_count": "21",
+        "logo": "1422530635logo.jpg",
+        "city": "Itanagar",
+        "city_id": "35",
+        "state": "Arunachal Pradesh",
+        "state_id": "3",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Des",
+        "display_name": "B.Des - Bachelor of Design",
+        "total_fees_per_yr": "",
+        "grand_total": 2994000,
+        "link": "courses-fees?slug=bachelor-of-design-bdes&course_type=Full-Time"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4.2,
+        "review_count": "1614",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "25617_MANIPAL.jpg",
+        "name": "Manipal Academy of Higher Education - [MAHE]",
+        "major_stream_rating": 9.1,
+        "url": "university/25617-manipal-academy-of-higher-education-mahe-manipal",
+        "id": "25617",
+        "review_count": "1614",
+        "logo": "1617277594image2.png",
+        "city": "Manipal",
+        "city_id": "9309",
+        "state": "Karnataka",
+        "state_id": "17",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Arch",
+        "display_name": "B.Arch - Bachelor of Architecture",
+        "total_fees_per_yr": 144000,
+        "grand_total": "",
+        "link": "bachelor-of-architecture-barch-5653"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4.1,
+        "review_count": "1261",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "1599193361PuCampus.jpg",
+        "name": "Parul University",
+        "major_stream_rating": 9.8,
+        "url": "university/55884-parul-university-vadodara",
+        "id": "55884",
+        "review_count": "1261",
+        "logo": "1750932264download6.jpg",
+        "city": "Vadodara",
+        "city_id": "154",
+        "state": "Gujarat",
+        "state_id": "12",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Arch",
+        "display_name": "B.Arch - Bachelor of Architecture",
+        "total_fees_per_yr": 285000,
+        "grand_total": "",
+        "link": "courses-fees?course_id=5653"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4,
+        "review_count": "3089",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "25896_SRM_APP.jpg",
+        "name": "SRM Institute of Science and Technology - [SRMIST]",
+        "major_stream_rating": 10,
+        "url": "university/25896-srm-institute-of-science-and-technology-srmist-chennai",
+        "id": "25896",
+        "review_count": "3089",
+        "logo": "15807262501569304335phpHattQO.png",
+        "city": "Chennai",
+        "city_id": "471",
+        "state": "Tamil Nadu",
+        "state_id": "31",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Des",
+        "display_name": "B.Des - Bachelor of Design",
+        "total_fees_per_yr": 249000,
+        "grand_total": "",
+        "link": "courses-fees?slug=bachelor-of-design-bdes&course_type=Full-Time"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4.2,
+        "review_count": "6150",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "1705314883unnamed.jpg",
+        "name": "Lovely Professional University - [LPU]",
+        "major_stream_rating": 9.7,
+        "url": "university/25787-lovely-professional-university-lpu-jalandhar",
+        "id": "25787",
+        "review_count": "6150",
+        "logo": "1744630559Screenshot20250414at16.47.48.png",
+        "city": "Jalandhar",
+        "city_id": "423",
+        "state": "Punjab",
+        "state_id": "28",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Sc",
+        "display_name": "B.Sc - Bachelor of Science",
+        "total_fees_per_yr": 6400,
+        "grand_total": "",
+        "link": "bachelor-of-science-bsc-zoology-21530"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4.1,
+        "review_count": "1677",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "1491826680cvr.png",
+        "name": "Indira Gandhi National Open University - [IGNOU]",
+        "major_stream_rating": 9.6,
+        "url": "university/25451-indira-gandhi-national-open-university-ignou-new-delhi",
+        "id": "25451",
+        "review_count": "1677",
+        "logo": "1491826680logo.png",
+        "area_name": "Maidan Garhi",
+        "area_id": "116",
+        "city": "New Delhi",
+        "city_id": "125",
+        "state": "Delhi NCR",
+        "state_id": "10",
+        "approved_by": null,
+        "tagline": "Best in Faculty"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Com",
+        "display_name": "B.Com - Bachelor of Commerce",
+        "total_fees_per_yr": 30000,
+        "grand_total": "",
+        "link": "courses-fees?slug=bachelor-of-commerce-bcom-hons&course_type=Full-Time"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4.1,
+        "review_count": "207",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "1683652771Building1286x193px.jpg",
+        "name": "Vikrant University",
+        "major_stream_rating": 8.1,
+        "url": "university/60838-vikrant-university-gwalior",
+        "id": "60838",
+        "review_count": "207",
+        "logo": "1745054562Screenshot20250324113812.png",
+        "city": "Gwalior",
+        "city_id": "287",
+        "state": "Madhya Pradesh",
+        "state_id": "20",
+        "approved_by": null,
+        "tagline": "Best in Faculty"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Arch",
+        "display_name": "B.Arch - Bachelor of Architecture",
+        "total_fees_per_yr": 172000,
+        "grand_total": "",
+        "link": "courses-fees?course_id=5653"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4,
+        "review_count": "188",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "1587187529567446614912461580895842448414633288007680n.jpg",
+        "name": "MGM University - [MGMU]",
+        "major_stream_rating": 9.4,
+        "url": "university/60600-mgm-university-mgmu-aurangabad",
+        "id": "60600",
+        "review_count": "188",
+        "logo": "16034579041603439719Screenshot20201023132505.jpg",
+        "city": "Aurangabad",
+        "city_id": "70",
+        "state": "Maharashtra",
+        "state_id": "21",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    }
+  ],
+  "notificationData": {
+    "headIds": [
+      "10460",
+      "18359",
+      "59202",
+      "25606"
+    ],
+    "college_category": [
+      "3"
+    ]
+  },
+  "rankingHasCategory": false
+}

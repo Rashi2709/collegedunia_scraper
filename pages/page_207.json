@@ -1,0 +1,1751 @@
+{
+  "canonicalUrl": "",
+  "fullUrl": "india-colleges",
+  "adsParams": {
+    "stream": "0",
+    "page": "listing"
+  },
+  "featured_colleges": [],
+  "has_text_ranking": false,
+  "colleges": [
+    {
+      "college_id": "26011",
+      "college_name": "Presidency University",
+      "college_short_form": "Presidency University Kolkata",
+      "state": "West Bengal",
+      "state_id": "35",
+      "city_id": "608",
+      "college_city": "Kolkata",
+      "logo": "public/college_data/images/logos/1514265686Logo.jpg",
+      "cover": "public/college_data/images/appImage/1485329702app1.jpg",
+      "approvals": [
+        "UGC"
+      ],
+      "major_stream_rating": "8.1",
+      "rating": "8.1",
+      "fees": [
+        {
+          "link": "courses-fees?slug=bachelor-of-science-bsc-hons&course_type=Full-Time",
+          "fee": 5100,
+          "short_form": "B.Sc",
+          "name": "B.Sc - Bachelor of Science",
+          "count": 9,
+          "type": "First Year Fees",
+          "course_id": "6"
+        },
+        {
+          "link": "courses-fees?slug=master-of-science-msc&course_type=Full-Time",
+          "fee": 4260,
+          "short_form": "M.Sc",
+          "name": "M.Sc - Master of Science",
+          "count": 12,
+          "type": "First Year Fees",
+          "course_id": "111"
+        }
+      ],
+      "reviewsData": {
+        "student": "Shreya Haldar",
+        "studentStatus": null,
+        "avgRating": 4.1,
+        "defaultDesc": "I had applied to other colleges under CU, got selected and did get admitted to Lady Brabourne College but I chose Presidency Univeristy over other colleges because of its rich legacy in the history of SouthAsia. Presidency University which was formerly known as the Hindu College has a decorated list of alumni, with the names of Satyajit Ray, Abhijit Banerjee, Amartya Sen, Swami Vivekananda, Jyoti Basu, Jadunath Sarkar, R.C. Majumdar and so on. \nThere is an entrance exam held, PUBDET for admission in the UG courses while for the PG courses PUMDET exam is available. The eligibility for UG courses are 12th pass with an aggregate of 75% minimum required for the board exams. The admission process takes place smoothly, without any hassle as the seniors help the students in case of a query and are really helpful in making the students understand the nuances of the admission process.",
+        "totalStudent": "140",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 4,
+            "poor": 14,
+            "avg": 7,
+            "very_good": 25,
+            "excellent": 32,
+            "total": 82
+          },
+          "avg_reviews_academic_rating": 4.35,
+          "avg_reviews_faculty_rating": 4.35,
+          "avg_reviews_infrastructure_rating": 4.4,
+          "avg_reviews_accommodation_food_rating": 3.85,
+          "avg_reviews_social_life_rating": 4.2,
+          "avg_reviews_placement_rating": 3.25,
+          "avg_total": 4.1,
+          "total_student": "140"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2025,
+          "logo": "nirf1569843987.png",
+          "category_ranking": null,
+          "agencyId": 13,
+          "rankingOfCollege": 151,
+          "rankingOutOfTotalNoOfCollege": 200,
+          "agency": "NIRF"
+        }
+      ],
+      "singlePage": "0",
+      "url": "university/26011-presidency-university-kolkata",
+      "cutoff_data": [],
+      "tagline": "Best in Infrastructure",
+      "placement": {
+        "average_salary": "500000",
+        "highest_salary": "1300000"
+      },
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "university/26011-presidency-university-kolkata/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "nirf1569843987.png",
+          "1_i_gauge_black_no_bg_rgb@4x1718000711.png",
+          "the_week1569844170.png"
+        ],
+        "count": 4
+      },
+      "is_compare": true,
+      "listing_name": "",
+      "naac_grading": "A",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "82",
+      "videoCount": "1",
+      "courseCount": 54,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        },
+        "compare": {
+          "name": "College Compare",
+          "tooltip": ""
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Library",
+        "Laboratory",
+        "Comp Labs",
+        "Gym",
+        "Medical",
+        "Hostel",
+        "Auditorium",
+        "Sports"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "55437",
+      "college_name": "MEASI Institute of Management - [MIM]",
+      "college_short_form": "MEASI Institute of Management Chennai",
+      "state": "Tamil Nadu",
+      "state_id": "31",
+      "city_id": "471",
+      "college_city": "Chennai",
+      "logo": "public/college_data/images/logos/1749709855Screenshot20250612120031.png",
+      "cover": "public/college_data/images/appImage/55437_app - Copy.jpg",
+      "approvals": [
+        "AICTE"
+      ],
+      "major_stream_rating": "8.0992",
+      "rating": "8.1",
+      "fees": [
+        {
+          "link": "courses-fees?slug=master-of-business-administration-mba&course_type=Full-Time",
+          "fee": 350000,
+          "short_form": "MBA/PGDM",
+          "name": "MBA/PGDM - Master of Business Administration",
+          "count": 10,
+          "type": "First Year Fees",
+          "course_id": "120"
+        }
+      ],
+      "reviewsData": {
+        "student": "Noorul Halidh",
+        "studentStatus": null,
+        "avgRating": 3.9,
+        "defaultDesc": "The admission process involves filling out an application form and being interviewed by the respective principal and lecturer and they conducted entrance exams which they conduct 3 rounds. 1. Personal interview 2.Group discussion 3.Aptitude Test.",
+        "totalStudent": "32",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 0,
+            "poor": 4,
+            "avg": 0,
+            "very_good": 4,
+            "excellent": 5,
+            "total": 13
+          },
+          "avg_reviews_academic_rating": 4.225,
+          "avg_reviews_faculty_rating": 4.125,
+          "avg_reviews_infrastructure_rating": 3.6,
+          "avg_reviews_accommodation_food_rating": 3.6,
+          "avg_reviews_social_life_rating": 3.75,
+          "avg_reviews_placement_rating": 4.025,
+          "avg_total": 3.9,
+          "total_student": "32"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2025,
+          "logo": "outlook1569844006.png",
+          "agencyId": 28,
+          "rankingOfCollege": 157,
+          "rankingOutOfTotalNoOfCollege": 200,
+          "agency": "Outlook"
+        },
+        {
+          "year": 2025,
+          "logo": "screenshot_2023_02_04_1710061675510850.png",
+          "agencyId": 41,
+          "rankingOfCollege": 70,
+          "rankingOutOfTotalNoOfCollege": 122,
+          "agency": "IIRF"
+        }
+      ],
+      "singlePage": "0",
+      "url": "college/55437-measi-institute-of-management-mim-chennai",
+      "cutoff_data": [],
+      "tagline": "Best in Faculty",
+      "placement": {
+        "average_salary": "483000",
+        "highest_salary": "1200000"
+      },
+      "placement_percentage": "63",
+      "top_course": [],
+      "view_all_course": "college/55437-measi-institute-of-management-mim-chennai/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "outlook1569844006.png",
+          "screenshot_2023_02_04_1710061675510850.png",
+          "the_week1569844170.png"
+        ],
+        "count": 4
+      },
+      "is_compare": false,
+      "listing_name": "",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "0",
+      "videoCount": "0",
+      "courseCount": 14,
+      "availableTabs": {
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Classrooms",
+        "Library",
+        "Medical",
+        "Auditorium",
+        "Comp Labs",
+        "Cafeteria",
+        "Transport",
+        "Laboratory",
+        "Sports",
+        "e-classroom",
+        "Hostel",
+        "Security"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "57995",
+      "college_name": "St. Aloysius Institute of Technology - [SAIT]",
+      "college_short_form": "St. Aloysius Institute of Technology Jabalpur",
+      "state": "Madhya Pradesh",
+      "state_id": "20",
+      "city_id": "291",
+      "college_city": "Jabalpur",
+      "logo": "public/college_data/images/logos/148498355657995l.jpg",
+      "cover": "public/college_data/images/appImage/148498355657995ap.jpg",
+      "approvals": [
+        "AICTE"
+      ],
+      "major_stream_rating": "8.0992",
+      "rating": "8.1",
+      "fees": [
+        {
+          "link": "courses-fees?slug=bachelor-of-engineering-be&course_type=Full-Time",
+          "fee": 48100,
+          "short_form": "BE/B.Tech",
+          "name": "BE/B.Tech - Bachelor of Technology",
+          "count": 5,
+          "type": "First Year Fees",
+          "course_id": "18"
+        },
+        {
+          "link": "courses-fees?slug=diploma-in-engineering-polytechnic&course_type=Full-Time",
+          "fee": 24000,
+          "short_form": "Polytechnic",
+          "name": "Polytechnic",
+          "count": 4,
+          "type": "First Year Fees",
+          "course_id": "215"
+        }
+      ],
+      "reviewsData": {
+        "student": "Moses Charlie",
+        "studentStatus": null,
+        "avgRating": 4.1,
+        "defaultDesc": "I Choose Btech in Computer Science. I got the admission through jee mains score card. Actually I apply mp counselling through jee score card. There is no reservation benefits for me. As I am general student. just got my adddmission through jee score card\n\nEven our college is giving direct addmission also. Those who want addmission they can contact any facuty. \n\nVery easy to get admission\n\nI suggest to college. dont take students from village background and those who have less percentage. Actually our college is focusing on SC/ST students. because they are getting scholarship. \n\nIf educated students makes college better.",
+        "totalStudent": "10",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 0,
+            "poor": 3,
+            "avg": 0,
+            "very_good": 4,
+            "excellent": 3,
+            "total": 10
+          },
+          "avg_reviews_academic_rating": 4.45,
+          "avg_reviews_faculty_rating": 4.2,
+          "avg_reviews_infrastructure_rating": 4.35,
+          "avg_reviews_accommodation_food_rating": 3.25,
+          "avg_reviews_social_life_rating": 4.25,
+          "avg_reviews_placement_rating": 4.2,
+          "avg_total": 4.1,
+          "total_student": "10"
+        }
+      },
+      "rankingData": [],
+      "singlePage": "0",
+      "url": "college/57995-st-aloysius-institute-of-technology-sait-jabalpur",
+      "cutoff_data": [],
+      "tagline": "Best in Faculty",
+      "placement": {
+        "average_salary": "0",
+        "highest_salary": "550000"
+      },
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "college/57995-st-aloysius-institute-of-technology-sait-jabalpur/cutoff",
+      "stream_ranking": {
+        "count": 0
+      },
+      "is_compare": false,
+      "listing_name": "",
+      "naac_grading": "A+",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "42",
+      "videoCount": "0",
+      "courseCount": 15,
+      "availableTabs": {
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Wi-FI Campus",
+        "Hostel",
+        "Cafeteria",
+        "Transport",
+        "Sports",
+        "Comp Labs",
+        "Library",
+        "Laboratory",
+        "Classrooms",
+        "Auditorium"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "57761",
+      "college_name": "Bapatla Women’s Engineering College - [BWEC]",
+      "college_short_form": "Bapatla Women’s Engineering College",
+      "state": "Andhra Pradesh",
+      "state_id": "2",
+      "city_id": "11570",
+      "college_city": "Bapatla",
+      "logo": "public/college_data/images/logos/171715228231may.png",
+      "cover": "public/college_data/images/appImage/57761_build.png",
+      "approvals": [
+        "AICTE"
+      ],
+      "major_stream_rating": "8.0968",
+      "rating": "8.1",
+      "fees": [
+        {
+          "link": "courses-fees?slug=bachelor-of-technology-btech&course_type=Full-Time",
+          "fee": 40000,
+          "short_form": "BE/B.Tech",
+          "name": "BE/B.Tech - Bachelor of Technology",
+          "count": 5,
+          "type": "First Year Fees",
+          "course_id": "18"
+        }
+      ],
+      "reviewsData": {
+        "student": "Chilakalapudi sanjusha",
+        "studentStatus": null,
+        "avgRating": 3.8,
+        "defaultDesc": "teh colleges i applied after i completed my intermidiate are andhra university kits and rvr and jc and bhimavaram vishnu and gudlavaleru engineering college vignan university in those colleges i got seat in bapatla womwns engineering college i chooe this college from the other college because this is womens college it is benefit to us to move free and independent in society so thats why i choose this colege from the the other college and my parents also agree with this college ",
+        "totalStudent": "5",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 0,
+            "poor": 0,
+            "avg": 0,
+            "very_good": 3,
+            "excellent": 0,
+            "total": 3
+          },
+          "avg_reviews_academic_rating": 4.1,
+          "avg_reviews_faculty_rating": 4.1,
+          "avg_reviews_infrastructure_rating": 4.3,
+          "avg_reviews_accommodation_food_rating": 3.35,
+          "avg_reviews_social_life_rating": 3.85,
+          "avg_reviews_placement_rating": 2.85,
+          "avg_total": 3.8,
+          "total_student": "5"
+        }
+      },
+      "rankingData": [],
+      "singlePage": "0",
+      "url": "college/57761-bapatla-womens-engineering-college-bwec-bapatla",
+      "cutoff_data": [],
+      "tagline": "",
+      "placement": {
+        "average_salary": "300000",
+        "highest_salary": "400000"
+      },
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "college/57761-bapatla-womens-engineering-college-bwec-bapatla/cutoff",
+      "stream_ranking": {
+        "count": 0
+      },
+      "is_compare": false,
+      "listing_name": "",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "23",
+      "videoCount": "0",
+      "courseCount": 5,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        }
+      },
+      "facilities": [
+        "Classrooms",
+        "Laboratory",
+        "Library",
+        "Security",
+        "Auditorium",
+        "Cafeteria",
+        "Hostel",
+        "Medical"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "59511",
+      "college_name": "Jain College of Engineering and Technology - [JCET]",
+      "college_short_form": "Jain College of Engineering and Technology Hubli",
+      "state": "Karnataka",
+      "state_id": "17",
+      "city_id": "9174",
+      "college_city": "Hubli",
+      "logo": "public/college_data/images/logos/1540815425jlogo.jpg",
+      "cover": "public/college_data/images/appImage/1540812120cover1.png",
+      "approvals": [
+        "AICTE"
+      ],
+      "major_stream_rating": "8.0944",
+      "rating": "8.1",
+      "fees": [
+        {
+          "link": "courses-fees?slug=bachelor-of-engineering-be&course_type=Full-Time",
+          "fee": 220000,
+          "short_form": "BE/B.Tech",
+          "name": "BE/B.Tech - Bachelor of Technology",
+          "count": 5,
+          "type": "First Year Fees",
+          "course_id": "18"
+        },
+        {
+          "link": "courses-fees?slug=bachelor-of-engineering-be-lateral&course_type=Full-Time",
+          "fee": 200000,
+          "short_form": "BE/B.Tech Lateral",
+          "name": "BE/B.Tech lateral - Bachelor of Technology Lateral",
+          "count": 5,
+          "type": "First Year Fees",
+          "course_id": "218"
+        }
+      ],
+      "reviewsData": {
+        "student": "Student",
+        "studentStatus": null,
+        "avgRating": 4.1,
+        "defaultDesc": "I had applied to BVB ,SDM,kle and some others also but due to my CET  ranking I got this college \nIn management category this college has the best fee . affordable \nI got rejected because I didn't had a good ranking in KCET \nOther colleges have much high fees compared to this college \nKCET matters a lot in Karnataka \nThe admission process is very easy ,walkin to the office discuss with the department person \nU can have a talk with the college principle also \nKCET COMEDK are the most important exams in Karnataka for engineering colleges \nNo cutoff limit for mechanical department \nBut for cs 40000\nEc 40000\nCivil no limit \nThere is mnageny type admission were there is donation we can pay and get the seat ",
+        "totalStudent": "17",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 0,
+            "poor": 2,
+            "avg": 0,
+            "very_good": 9,
+            "excellent": 3,
+            "total": 14
+          },
+          "avg_reviews_academic_rating": 4.25,
+          "avg_reviews_faculty_rating": 4.35,
+          "avg_reviews_infrastructure_rating": 4.25,
+          "avg_reviews_accommodation_food_rating": 3.8,
+          "avg_reviews_social_life_rating": 4.4,
+          "avg_reviews_placement_rating": 3.7,
+          "avg_total": 4.1,
+          "total_student": "17"
+        }
+      },
+      "rankingData": [],
+      "singlePage": "0",
+      "url": "college/59511-jain-college-of-engineering-and-technology-jcet-hubli",
+      "cutoff_data": [],
+      "tagline": "Best in Social Life",
+      "placement": {
+        "average_salary": "0",
+        "highest_salary": "900000"
+      },
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "college/59511-jain-college-of-engineering-and-technology-jcet-hubli/cutoff",
+      "stream_ranking": {
+        "count": 0
+      },
+      "is_compare": false,
+      "listing_name": "",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "16",
+      "videoCount": "1",
+      "courseCount": 11,
+      "availableTabs": {
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        }
+      },
+      "facilities": [
+        "Classrooms",
+        "Library",
+        "Laboratory",
+        "Medical",
+        "Security",
+        "Cafeteria"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "24593",
+      "college_name": "Vidya Jyothi Institute of Technology - [VJIT]",
+      "college_short_form": "VJIT",
+      "state": "Telangana",
+      "state_id": "37",
+      "city_id": "8",
+      "college_city": "Hyderabad",
+      "logo": "public/college_data/images/logos/1754139535Screenshot20250802182838.png",
+      "cover": "public/college_data/images/appImage/24593_VJIT_APP.jpg",
+      "approvals": [
+        "AICTE",
+        "NBA"
+      ],
+      "major_stream_rating": "8.092",
+      "rating": "8.1",
+      "fees": [
+        {
+          "link": "courses-fees?slug=bachelor-of-technology-btech&course_type=Full-Time",
+          "fee": 115000,
+          "short_form": "BE/B.Tech",
+          "name": "BE/B.Tech - Bachelor of Technology",
+          "count": 11,
+          "type": "First Year Fees",
+          "course_id": "18"
+        },
+        {
+          "link": "courses-fees?slug=master-of-technology-mtech&course_type=Full-Time",
+          "fee": 57000,
+          "short_form": "ME/M.Tech",
+          "name": "ME/M.Tech - Master of Technology",
+          "count": 6,
+          "type": "First Year Fees",
+          "course_id": "125"
+        }
+      ],
+      "reviewsData": {
+        "student": "aila vishnu vardhan",
+        "studentStatus": null,
+        "avgRating": 4,
+        "defaultDesc": "i applied for other many top engireening collges,but i got seat in this college by writing exam called eamcet ,only thing which is good is they encourage a talent a lot ,rather than studies,you can be in a clubs ,be a presidnets,and nay lead role.where other college wont allow,but this college allow it,which makes a big diffrence here,admsiion procees is of two types by mangement quota or conver quoata.i got it through convernr quoata.it is the best way with less cost",
+        "totalStudent": "203",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 0,
+            "poor": 7,
+            "avg": 9,
+            "very_good": 67,
+            "excellent": 71,
+            "total": 154
+          },
+          "avg_reviews_academic_rating": 4.05,
+          "avg_reviews_faculty_rating": 4.1,
+          "avg_reviews_infrastructure_rating": 4.1,
+          "avg_reviews_accommodation_food_rating": 3.6,
+          "avg_reviews_social_life_rating": 3.95,
+          "avg_reviews_placement_rating": 3.95,
+          "avg_total": 4,
+          "total_student": "203"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2023,
+          "logo": "india_today_1569843914.png",
+          "agencyId": 17,
+          "rankingOfCollege": 159,
+          "rankingOutOfTotalNoOfCollege": 281,
+          "agency": "Indiatoday"
+        },
+        {
+          "year": 2023,
+          "logo": "innovation_nirf1686815546.png",
+          "agencyId": 38,
+          "rankingOfCollege": 151,
+          "rankingOutOfTotalNoOfCollege": 312,
+          "agency": "NIRF Innovation"
+        }
+      ],
+      "singlePage": "0",
+      "url": "college/24593-vidya-jyothi-institute-of-technology-vjit-hyderabad",
+      "cutoff_data": [],
+      "tagline": "Best in Academics",
+      "placement": {
+        "average_salary": "500000",
+        "highest_salary": "2000000"
+      },
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "college/24593-vidya-jyothi-institute-of-technology-vjit-hyderabad/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "india_today_1569843914.png",
+          "the_week1569844170.png",
+          "nirf1569843987.png"
+        ],
+        "count": 7
+      },
+      "is_compare": true,
+      "listing_name": "",
+      "naac_grading": "A+",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "87",
+      "videoCount": "3",
+      "courseCount": 31,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        },
+        "compare": {
+          "name": "College Compare",
+          "tooltip": ""
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Comp Labs",
+        "Sports",
+        "Medical",
+        "Cafeteria",
+        "Laboratory",
+        "Library",
+        "Auditorium",
+        "Gym",
+        "Classrooms",
+        "Transport",
+        "Hostel"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "55919",
+      "college_name": "KCT Business School - [KCTBS]",
+      "college_short_form": "KCT Business School Coimbatore",
+      "state": "Tamil Nadu",
+      "state_id": "31",
+      "city_id": "472",
+      "college_city": "Coimbatore",
+      "logo": "public/college_data/images/logos/1462526915logo.jpeg",
+      "cover": "public/college_data/images/appImage/1612953221DiscussionRooms.png",
+      "approvals": [
+        "AICTE",
+        "NBA"
+      ],
+      "major_stream_rating": "8.09148",
+      "rating": "8.1",
+      "fees": [
+        {
+          "link": "courses-fees?slug=master-of-business-administration-mba&course_type=Full-Time",
+          "fee": 150000,
+          "short_form": "MBA/PGDM",
+          "name": "MBA/PGDM - Master of Business Administration",
+          "count": 6,
+          "type": "First Year Fees",
+          "course_id": "120"
+        },
+        {
+          "link": "courses-fees?slug=phd&course_type=Full-Time",
+          "fee": 100000,
+          "short_form": "M.Phil/Ph.D in Management",
+          "name": "M.Phil/Ph.D in Management",
+          "count": 2,
+          "type": "Total Fees",
+          "course_id": "104"
+        }
+      ],
+      "reviewsData": {
+        "student": "Gowtham Kalyan",
+        "studentStatus": "Alumna/Alumnus",
+        "avgRating": 4.3,
+        "defaultDesc": "I paid only INR 430,000 for one year and around 8.7 lacs for the entire course. Which was not expensive at all. But you gotta make peace with the fact that you will be looking for a job on your own. Overall, the expenses were very pocket-friendly.",
+        "totalStudent": "5",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 0,
+            "poor": 0,
+            "avg": 0,
+            "very_good": 1,
+            "excellent": 4,
+            "total": 5
+          },
+          "avg_reviews_academic_rating": 4.4,
+          "avg_reviews_faculty_rating": 4.2,
+          "avg_reviews_infrastructure_rating": 4.7,
+          "avg_reviews_accommodation_food_rating": 4.1,
+          "avg_reviews_social_life_rating": 4.3,
+          "avg_reviews_placement_rating": 4,
+          "avg_total": 4.3,
+          "total_student": "5"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2024,
+          "logo": "the_week1569844170.png",
+          "agencyId": 33,
+          "rankingOfCollege": 113,
+          "rankingOutOfTotalNoOfCollege": 235,
+          "agency": "The Week"
+        }
+      ],
+      "singlePage": "0",
+      "url": "college/55919-kct-business-school-kctbs-coimbatore",
+      "cutoff_data": [],
+      "tagline": "Best in Infrastructure",
+      "placement": {
+        "average_salary": "437000",
+        "highest_salary": "1400000"
+      },
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "college/55919-kct-business-school-kctbs-coimbatore/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "the_week1569844170.png",
+          "india_today_1569843914.png",
+          "what_does_the_times_of_india_logo_stand_for_quora_india_emblam_602_2471600316640.jpg"
+        ],
+        "count": 4
+      },
+      "is_compare": false,
+      "listing_name": "",
+      "naac_grading": "A",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "13",
+      "videoCount": "1",
+      "courseCount": 8,
+      "availableTabs": {
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        }
+      },
+      "facilities": [
+        "Medical",
+        "Sports",
+        "Comp Labs",
+        "Laboratory",
+        "Library",
+        "Auditorium",
+        "Cafeteria",
+        "Classrooms"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "13593",
+      "college_name": "Government College of Engineering - [GCE]",
+      "college_short_form": "Government College of Engineering Chandrapur",
+      "state": "Maharashtra",
+      "state_id": "21",
+      "city_id": "326",
+      "college_city": "Chandrapur",
+      "logo": "public/college_data/images/logos/1748455268Screenshot20250528at11.24.58PM.png",
+      "cover": "public/college_data/images/appImage/1748455268Screenshot20250528at11.25.58PM.png",
+      "approvals": [
+        "AICTE"
+      ],
+      "major_stream_rating": "8.0896",
+      "rating": "8.1",
+      "fees": [
+        {
+          "link": "courses-fees?slug=bachelor-of-engineering-be&course_type=Full-Time",
+          "fee": 100000,
+          "short_form": "BE/B.Tech",
+          "name": "BE/B.Tech - Bachelor of Technology",
+          "count": 6,
+          "type": "Total Fees",
+          "course_id": "18"
+        },
+        {
+          "link": "courses-fees?slug=bachelor-of-engineering-be-lateral&course_type=Full-Time",
+          "fee": 75880,
+          "short_form": "BE/B.Tech Lateral",
+          "name": "BE/B.Tech lateral - Bachelor of Technology Lateral",
+          "count": 6,
+          "type": "Total Fees",
+          "course_id": "218"
+        }
+      ],
+      "reviewsData": {
+        "student": "Rupali Pande",
+        "studentStatus": null,
+        "avgRating": 3.7,
+        "defaultDesc": "I have applied to G.H Raisoni college of Engineering from Nagpur and Rajeev Gandhi College of Engineering Research and Technology, Chandrapur. I have been accepted by bothe the colleges. But the reason I chose Government college of Engineering, Chandrapur as it was affordable. RCERT was relatively expensive. Moreover GEC had better facilities in terms of learning and placement opportunities. I have appeared for MH-CET, Maharashtra Common Entrance Test. The admission process was smooth. There were the CAP rounds conducted and once the student has finalized the university tehy need to do the admission process in college. \nAlso the cut off for open category was 90, so I had made more than it, so it was easy to get there. I just regret that later GCE was later affiliated to Gondwana University Gadchiroli",
+        "totalStudent": "26",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 0,
+            "poor": 0,
+            "avg": 11,
+            "very_good": 6,
+            "excellent": 7,
+            "total": 24
+          },
+          "avg_reviews_academic_rating": 3.95,
+          "avg_reviews_faculty_rating": 3.8,
+          "avg_reviews_infrastructure_rating": 3.7,
+          "avg_reviews_accommodation_food_rating": 3.65,
+          "avg_reviews_social_life_rating": 4.2,
+          "avg_reviews_placement_rating": 2.75,
+          "avg_total": 3.7,
+          "total_student": "26"
+        }
+      },
+      "rankingData": [],
+      "singlePage": "0",
+      "url": "college/13593-government-college-of-engineering-gce-chandrapur",
+      "cutoff_data": [],
+      "tagline": "Best in Social Life",
+      "placement": {
+        "average_salary": "300000",
+        "highest_salary": "816000"
+      },
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "college/13593-government-college-of-engineering-gce-chandrapur/cutoff",
+      "stream_ranking": {
+        "count": 0
+      },
+      "is_compare": false,
+      "listing_name": "",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "33",
+      "videoCount": "0",
+      "courseCount": 16,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Comp Labs",
+        "Sports",
+        "Gym",
+        "Medical",
+        "Cafeteria",
+        "Laboratory",
+        "Library",
+        "Auditorium",
+        "Hostel"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "25755",
+      "college_name": "Biju Patnaik University of Technology - [BPUT]",
+      "college_short_form": "BPUT",
+      "state": "Odisha",
+      "state_id": "26",
+      "city_id": "407",
+      "college_city": "Rourkela",
+      "logo": "public/college_data/images/logos/15046162221421753246logo.png",
+      "cover": "public/college_data/images/appImage/15046162221447678844BPUTNEW.jpg",
+      "approvals": [
+        "AICTE",
+        "COA",
+        "UGC"
+      ],
+      "major_stream_rating": "8.0872",
+      "rating": "8.1",
+      "fees": [
+        {
+          "link": "courses-fees?slug=bachelor-of-technology-btech&course_type=Full-Time",
+          "fee": 235000,
+          "short_form": "BE/B.Tech",
+          "name": "BE/B.Tech - Bachelor of Technology",
+          "count": 26,
+          "type": "Total Fees",
+          "course_id": "18"
+        },
+        {
+          "link": "master-of-technology-mtech-environmental-engineering-2463",
+          "fee": 120000,
+          "short_form": "ME/M.Tech",
+          "name": "ME/M.Tech - Master of Technology",
+          "count": 33,
+          "type": "Total Fees",
+          "course_id": "125"
+        }
+      ],
+      "reviewsData": {
+        "student": "Anisha Agarwal",
+        "studentStatus": null,
+        "avgRating": 3.8,
+        "defaultDesc": "CET, Bhubaneswar is the ranked the No. 1 college under the Government of Odisha. I had appeared for the IIT-JEE so, as per my ranking, I was able to secure a seat in this college. The admission process, too, had been very smooth, with different dates allocated to different departments which made it less crowded and faster.",
+        "totalStudent": "3304",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 36,
+            "poor": 152,
+            "avg": 368,
+            "very_good": 1019,
+            "excellent": 1068,
+            "total": 2643
+          },
+          "avg_reviews_academic_rating": 3.90357,
+          "avg_reviews_faculty_rating": 3.97418,
+          "avg_reviews_infrastructure_rating": 3.817855,
+          "avg_reviews_accommodation_food_rating": 3.64512,
+          "avg_reviews_social_life_rating": 3.75983,
+          "avg_reviews_placement_rating": 3.4624,
+          "avg_total": 3.8,
+          "total_student": "3304"
+        }
+      },
+      "rankingData": [
+        {
+          "year": 2025,
+          "logo": "collegedunia_2025_ranking1733467060.png",
+          "agencyId": 42,
+          "rankingOfCollege": 364,
+          "rankingOutOfTotalNoOfCollege": 500,
+          "agency": "Collegedunia"
+        }
+      ],
+      "singlePage": "0",
+      "url": "university/25755-biju-patnaik-university-of-technology-bput-rourkela",
+      "cutoff_data": [],
+      "tagline": "Best in Infrastructure",
+      "placement": false,
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "university/25755-biju-patnaik-university-of-technology-bput-rourkela/cutoff",
+      "stream_ranking": {
+        "logo": [
+          "collegedunia_2025_ranking1733467060.png"
+        ],
+        "count": 1
+      },
+      "is_compare": true,
+      "listing_name": "BPUT",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "41",
+      "videoCount": "0",
+      "courseCount": 100,
+      "availableTabs": {
+        "admission": {
+          "name": "Admission 2025",
+          "tooltip": " - Admission Details 2025"
+        },
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        },
+        "ranking": {
+          "name": "Ranking",
+          "tooltip": " Ranking 2025 In India And World"
+        },
+        "affiliated-colleges": {
+          "name": "Affiliated Colleges",
+          "tooltip": " - Affiliated Colleges "
+        },
+        "compare": {
+          "name": "College Compare",
+          "tooltip": ""
+        },
+        "profile": {
+          "name": "Profile",
+          "tooltip": ""
+        }
+      },
+      "facilities": [
+        "Laboratory",
+        "Comp Labs",
+        "Cafeteria",
+        "Library",
+        "Medical",
+        "Sports",
+        "Auditorium",
+        "Classrooms"
+      ],
+      "distance": null
+    },
+    {
+      "college_id": "28706",
+      "college_name": "Madhuben & Bhanubhai Patel Institute of Technology - [MBPIT]",
+      "college_short_form": "Madhuben & Bhanubhai Patel Institute of Technology Anand",
+      "state": "Gujarat",
+      "state_id": "12",
+      "city_id": "132",
+      "college_city": "Anand",
+      "logo": "public/college_data/images/logos/1660827580MBIT02.jpg",
+      "cover": "public/college_data/images/appImage/1660827580CoverImage.jpg",
+      "approvals": [
+        "AICTE"
+      ],
+      "major_stream_rating": "8.0872",
+      "rating": "8.1",
+      "fees": [
+        {
+          "link": "courses-fees?slug=bachelor-of-engineering-be&course_type=Full-Time",
+          "fee": 94000,
+          "short_form": "BE/B.Tech",
+          "name": "BE/B.Tech - Bachelor of Technology",
+          "count": 4,
+          "type": "Total Fees",
+          "course_id": "18"
+        }
+      ],
+      "reviewsData": {
+        "student": "Shaikh Mohammad Moin Mohammad Ashfaq",
+        "studentStatus": null,
+        "avgRating": 4.1,
+        "defaultDesc": "This college is offering same teaching in 96000 that are given in 140000.Yes I know the placement is higher at 140000 colleges but that package are like 8LPA or maximum 12LPA this are mostly depends on our skills so as per my opinion MBPIT is affordable college.",
+        "totalStudent": "30",
+        "userReviewsData": {
+          "rating_stats": {
+            "terrible": 0,
+            "poor": 0,
+            "avg": 1,
+            "very_good": 14,
+            "excellent": 7,
+            "total": 22
+          },
+          "avg_reviews_academic_rating": 4.15,
+          "avg_reviews_faculty_rating": 4.5,
+          "avg_reviews_infrastructure_rating": 4.2,
+          "avg_reviews_accommodation_food_rating": 3.9,
+          "avg_reviews_social_life_rating": 4,
+          "avg_reviews_placement_rating": 3.85,
+          "avg_total": 4.1,
+          "total_student": "30"
+        }
+      },
+      "rankingData": [],
+      "singlePage": "0",
+      "url": "college/28706-madhuben-and-bhanubhai-patel-institute-of-technology-mbpit-anand",
+      "cutoff_data": [],
+      "tagline": "Best in Academics",
+      "placement": {
+        "average_salary": "450000",
+        "highest_salary": "700000"
+      },
+      "placement_percentage": "0",
+      "top_course": [],
+      "view_all_course": "college/28706-madhuben-and-bhanubhai-patel-institute-of-technology-mbpit-anand/cutoff",
+      "stream_ranking": {
+        "count": 0
+      },
+      "is_compare": false,
+      "listing_name": "",
+      "naac_grading": "",
+      "defaultRankingData": [],
+      "exam": [],
+      "photoCount": "106",
+      "videoCount": "12",
+      "courseCount": 4,
+      "availableTabs": {
+        "reviews": {
+          "name": "Reviews",
+          "tooltip": " - Reviews "
+        },
+        "courses-fees": {
+          "name": "Courses & Fees",
+          "tooltip": " - Course & Fees Details "
+        },
+        "placement": {
+          "name": "Placement",
+          "tooltip": " - Placement Details and Companies Visiting "
+        },
+        "scholarship": {
+          "name": "Scholarship",
+          "tooltip": " - Scholarship Details "
+        },
+        "gallery": {
+          "name": "Gallery",
+          "tooltip": " - Photos & Videos "
+        },
+        "hostel": {
+          "name": "Hostel",
+          "tooltip": " - Hostel Details "
+        },
+        "faculty": {
+          "name": "Faculty",
+          "tooltip": " - List of Professors and Faculty "
+        },
+        "news": {
+          "name": "News & Articles",
+          "tooltip": " - News & Articles Details "
+        }
+      },
+      "facilities": [
+        "Library",
+        "Laboratory",
+        "Cafeteria",
+        "Medical",
+        "Sports",
+        "Auditorium",
+        "Hostel"
+      ],
+      "distance": null
+    }
+  ],
+  "count": 20580,
+  "hasNext": true,
+  "similar_college": [
+    {
+      "courses": {
+        "name": "B.Des",
+        "display_name": "B.Des - Bachelor of Design",
+        "total_fees_per_yr": 198000,
+        "grand_total": "",
+        "link": "bachelor-of-design-bdes-product-design-9670"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4,
+        "review_count": "3032",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "14973308071443084987AMITYNOIDANEW.jpg",
+        "name": "Amity University",
+        "major_stream_rating": 4,
+        "url": "university/54797-amity-university-noida",
+        "id": "54797",
+        "review_count": "3032",
+        "logo": "14973308071413537745logo.jpg",
+        "area_name": "Sector 125",
+        "area_id": "852",
+        "city": "Noida",
+        "city_id": "562",
+        "state": "Uttar Pradesh",
+        "state_id": "33",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    },
+    {
+      "courses": {
+        "name": "Diploma in Hotel Management",
+        "display_name": "Diploma in Hotel Management",
+        "total_fees_per_yr": 75000,
+        "grand_total": 75000,
+        "link": "courses-fees?slug=diploma&course_type=Full-Time"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4.2,
+        "review_count": "215",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "1592586164Cover.png",
+        "name": "NIMS University",
+        "major_stream_rating": 9.5,
+        "url": "university/25833-nims-university-jaipur",
+        "id": "25833",
+        "review_count": "215",
+        "logo": "1619257690NimsUniversitylogo.png",
+        "city": "Jaipur",
+        "city_id": "450",
+        "state": "Rajasthan",
+        "state_id": "29",
+        "approved_by": null,
+        "tagline": "Best in Faculty"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Sc",
+        "display_name": "B.Sc - Bachelor of Science",
+        "total_fees_per_yr": 20000,
+        "grand_total": "",
+        "link": "courses-fees?course_id=8798"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 3.8,
+        "review_count": "21",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "54848_himalyan_new1.jpg",
+        "name": "Himalayan University - [HU]",
+        "major_stream_rating": 9.2,
+        "url": "university/54848-himalayan-university-hu-itanagar",
+        "id": "54848",
+        "review_count": "21",
+        "logo": "1422530635logo.jpg",
+        "city": "Itanagar",
+        "city_id": "35",
+        "state": "Arunachal Pradesh",
+        "state_id": "3",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Arch",
+        "display_name": "B.Arch - Bachelor of Architecture",
+        "total_fees_per_yr": "",
+        "grand_total": 2195000,
+        "link": "bachelor-of-architecture-barch-5653"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4.2,
+        "review_count": "1614",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "25617_MANIPAL.jpg",
+        "name": "Manipal Academy of Higher Education - [MAHE]",
+        "major_stream_rating": 9.1,
+        "url": "university/25617-manipal-academy-of-higher-education-mahe-manipal",
+        "id": "25617",
+        "review_count": "1614",
+        "logo": "1617277594image2.png",
+        "city": "Manipal",
+        "city_id": "9309",
+        "state": "Karnataka",
+        "state_id": "17",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Arch",
+        "display_name": "B.Arch - Bachelor of Architecture",
+        "total_fees_per_yr": 144000,
+        "grand_total": "",
+        "link": "bachelor-of-architecture-barch-5653"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4.1,
+        "review_count": "1261",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "1599193361PuCampus.jpg",
+        "name": "Parul University",
+        "major_stream_rating": 9.8,
+        "url": "university/55884-parul-university-vadodara",
+        "id": "55884",
+        "review_count": "1261",
+        "logo": "1750932264download6.jpg",
+        "city": "Vadodara",
+        "city_id": "154",
+        "state": "Gujarat",
+        "state_id": "12",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Arch",
+        "display_name": "B.Arch - Bachelor of Architecture",
+        "total_fees_per_yr": 285000,
+        "grand_total": "",
+        "link": "courses-fees?course_id=5653"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4,
+        "review_count": "3090",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "25896_SRM_APP.jpg",
+        "name": "SRM Institute of Science and Technology - [SRMIST]",
+        "major_stream_rating": 10,
+        "url": "university/25896-srm-institute-of-science-and-technology-srmist-chennai",
+        "id": "25896",
+        "review_count": "3090",
+        "logo": "15807262501569304335phpHattQO.png",
+        "city": "Chennai",
+        "city_id": "471",
+        "state": "Tamil Nadu",
+        "state_id": "31",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Des",
+        "display_name": "B.Des - Bachelor of Design",
+        "total_fees_per_yr": 249000,
+        "grand_total": "",
+        "link": "courses-fees?slug=bachelor-of-design-bdes&course_type=Full-Time"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4.2,
+        "review_count": "6150",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "1705314883unnamed.jpg",
+        "name": "Lovely Professional University - [LPU]",
+        "major_stream_rating": 9.7,
+        "url": "university/25787-lovely-professional-university-lpu-jalandhar",
+        "id": "25787",
+        "review_count": "6150",
+        "logo": "1744630559Screenshot20250414at16.47.48.png",
+        "city": "Jalandhar",
+        "city_id": "423",
+        "state": "Punjab",
+        "state_id": "28",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Com",
+        "display_name": "B.Com - Bachelor of Commerce",
+        "total_fees_per_yr": 8950,
+        "grand_total": "",
+        "link": "bachelor-of-commerce-bcom-accounting-and-finance-21657"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4.1,
+        "review_count": "1677",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "1491826680cvr.png",
+        "name": "Indira Gandhi National Open University - [IGNOU]",
+        "major_stream_rating": 9.6,
+        "url": "university/25451-indira-gandhi-national-open-university-ignou-new-delhi",
+        "id": "25451",
+        "review_count": "1677",
+        "logo": "1491826680logo.png",
+        "area_name": "Maidan Garhi",
+        "area_id": "116",
+        "city": "New Delhi",
+        "city_id": "125",
+        "state": "Delhi NCR",
+        "state_id": "10",
+        "approved_by": null,
+        "tagline": "Best in Faculty"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Com",
+        "display_name": "B.Com - Bachelor of Commerce",
+        "total_fees_per_yr": 30000,
+        "grand_total": "",
+        "link": "courses-fees?slug=bachelor-of-commerce-bcom-hons&course_type=Full-Time"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4.1,
+        "review_count": "207",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "1683652771Building1286x193px.jpg",
+        "name": "Vikrant University",
+        "major_stream_rating": 8.1,
+        "url": "university/60838-vikrant-university-gwalior",
+        "id": "60838",
+        "review_count": "207",
+        "logo": "1745054562Screenshot20250324113812.png",
+        "city": "Gwalior",
+        "city_id": "287",
+        "state": "Madhya Pradesh",
+        "state_id": "20",
+        "approved_by": null,
+        "tagline": "Best in Faculty"
+      }
+    },
+    {
+      "courses": {
+        "name": "B.Arch",
+        "display_name": "B.Arch - Bachelor of Architecture",
+        "total_fees_per_yr": 172000,
+        "grand_total": "",
+        "link": "courses-fees?course_id=5653"
+      },
+      "reviews_avg_rating": {
+        "avg_total": 4,
+        "review_count": "188",
+        "reviews": true
+      },
+      "basic_info": {
+        "cover_image": "1587187529567446614912461580895842448414633288007680n.jpg",
+        "name": "MGM University - [MGMU]",
+        "major_stream_rating": 9.4,
+        "url": "university/60600-mgm-university-mgmu-aurangabad",
+        "id": "60600",
+        "review_count": "188",
+        "logo": "16034579041603439719Screenshot20201023132505.jpg",
+        "city": "Aurangabad",
+        "city_id": "70",
+        "state": "Maharashtra",
+        "state_id": "21",
+        "approved_by": null,
+        "tagline": "Best in Infrastructure"
+      }
+    }
+  ],
+  "notificationData": {
+    "headIds": [
+      "26011",
+      "55437",
+      "57995",
+      "57761"
+    ]
+  },
+  "rankingHasCategory": false
+}
